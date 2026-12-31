@@ -1,0 +1,9 @@
+out/
+bin/
+*.zip
+*.dll
+*.exe
+*.log
+__pycache__/
+hollow_knight_Data/
+Managed/

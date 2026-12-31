@@ -1,0 +1,1259 @@
+# HKAccess Raumkarte. Erzeugt von tools/atlas/gen_atlas.py aus den Daten von RandomizerMod
+# (https://github.com/homothetyhk/RandomizerMod, LGPL-2.1, Copyright homothetyhk und Mitwirkende).
+# Diese Datei steht unter der LGPL-2.1 (licenses/lgpl/LGPL-2.1.txt). Format:
+# D|Raum|Tuer|Zielraum|Zieltuer|Seiten (B beide, I nur hinein, O nur hinaus)|Bedingung
+# R|Raum=MapZone=Gebiet
+D|Room_temple|left1|Crossroads_02|door1|B|@left1
+D|Tutorial_01|right1|Town|left1|B|@right1|@*
+D|Tutorial_01|top1|||O|0
+D|Tutorial_01|top2|Cliffs_02|bot1|B|@top2|@*+b:hasWalljump
+D|Town|left1|Tutorial_01|right1|B|@left1|@*+b:hasWalljump|@right1+(b:hasWalljump|b:hasSuperDash)
+D|Town|bot1|Crossroads_01|top1|B|@bot1|@*
+D|Town|right1|Mines_10|left1|B|@right1|(@*+b:hasWalljump|@left1)+b:hasDoubleJump+b:hasSuperDash
+D|Town|top1|||O|0
+D|Town|door_station|Room_Town_Stag_Station|left1|B|@door_station
+D|Town|door_sly|Room_shop|left1|B|@door_sly|@*+b:slyRescued
+D|Town|door_mapper|Room_mapper|left1|B|@door_mapper|@*
+D|Town|door_jiji|Room_Ouiji|left1|B|@door_jiji|@*+b:jijiDoorUnlocked
+D|Town|door_bretta|Room_Bretta|right1|B|@door_bretta|@*+b:brettaRescued
+D|Town|room_divine|Grimm_Divine|left1|B|@room_divine|@*+b:nightmareLanternLit
+D|Town|room_grimm|Grimm_Main_Tent|left1|B|@room_grimm|@*+b:nightmareLanternLit
+D|Room_shop|left1|Town|door_sly|B|@left1
+D|Room_Town_Stag_Station|left1|Town|door_station|B|@left1
+D|Room_mapper|left1|Town|door_mapper|B|@left1
+D|Room_Bretta|right1|Town|door_bretta|B|@right1
+D|Room_Ouiji|left1|Town|door_jiji|B|@left1
+D|Grimm_Divine|left1|Town|room_divine|B|@left1
+D|Grimm_Main_Tent|left1|Town|room_grimm|B|@left1
+D|Crossroads_01|top1|Town|bot1|B|@top1|@left1|@right1
+D|Crossroads_01|left1|Crossroads_07|right1|B|@left1|@top1|@right1
+D|Crossroads_01|right1|Crossroads_02|left1|B|@right1|@top1|@left1
+D|Crossroads_02|left1|Crossroads_01|right1|B|@left1|@door1|@right1
+D|Crossroads_02|door1|Room_temple|left1|B|@door1|@left1|@right1
+D|Crossroads_02|right1|Crossroads_39|left1|B|@right1|@left1|@door1
+D|Crossroads_03|right1|Crossroads_15|left1|B|@right1|@*
+D|Crossroads_03|right2|Mines_33|left1|B|@right2|@*
+D|Crossroads_03|left1|Crossroads_21|right1|B|@left1|@*
+D|Crossroads_03|left2|Crossroads_47|right1|B|@left2|@*
+D|Crossroads_03|bot1|Crossroads_19|top1|B|@bot1|@*
+D|Crossroads_03|top1|Crossroads_16|bot1|B|@top1|@*
+D|Crossroads_04|left1|Crossroads_19|right1|B|@left1|@door_Mender_House|@door1|@door_charmshop|@right1|@top1
+D|Crossroads_04|top1|Crossroads_27|bot1|B|@top1|@door_Mender_House|@door1|@door_charmshop|@right1|@left1
+D|Crossroads_04|door_Mender_House|Room_Mender_House|left1|B|@door_Mender_House|@door1|@door_charmshop|@right1|(@left1|@top1)+(b:killedBigFly|@left1|@top1|@door_Mender_House|@door1|@door_charmshop|@right1)
+D|Crossroads_04|door1|Room_ruinhouse|left1|B|@door1|@door_Mender_House|@door_charmshop|@right1|(@left1|@top1)+(b:killedBigFly|@left1|@top1|@door_Mender_House|@door1|@door_charmshop|@right1)
+D|Crossroads_04|door_charmshop|Room_Charm_Shop|left1|B|@door_charmshop|@right1|(@door1|@door_Mender_House|(@left1|@top1)+(b:killedBigFly|@left1|@top1|@door_Mender_House|@door1|@door_charmshop|@right1))+(b:hasWalljump|b:hasDash|b:hasDoubleJump|b:hasSuperDash)
+D|Crossroads_04|right1|Crossroads_50|left1|B|@right1|(@door_Mender_House|@door1|@door_charmshop|(@left1|@top1)+(b:killedBigFly|@left1|@top1|@door_Mender_House|@door1|@door_charmshop|@right1))+(b:hasWalljump+b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|Crossroads_05|left1|Crossroads_07|right2|B|@left1|@right1
+D|Crossroads_05|right1|Crossroads_40|left1|B|@right1|@left1
+D|Crossroads_06|left1|Crossroads_33|right1|B|@left1|@door1|@right1
+D|Crossroads_06|door1|Crossroads_ShamanTemple|left1|B|@door1|@left1|@right1
+D|Crossroads_06|right1|Crossroads_10|left1|B|@right1|@left1|@door1
+D|Crossroads_07|left1|Crossroads_38|right1|B|@left1|@*
+D|Crossroads_07|left2|Crossroads_11_alt|right1|B|@left2|@*
+D|Crossroads_07|left3|Crossroads_25|right1|B|@left3|@*
+D|Crossroads_07|right1|Crossroads_01|left1|B|@right1|@*
+D|Crossroads_07|right2|Crossroads_05|left1|B|@right2|@*
+D|Crossroads_07|bot1|Crossroads_33|top1|B|@bot1|@*
+D|Crossroads_08|left1|Crossroads_33|right2|B|@left1|@*
+D|Crossroads_08|left2|Crossroads_18|right1|B|@left2|@*
+D|Crossroads_08|right1|Crossroads_30|left1|B|@right1|@*
+D|Crossroads_08|right2|Crossroads_13|left1|B|@right2|@*
+D|Crossroads_09|left1|Crossroads_36|right2|B|@left1|@right1+(b:killedMawlek|@left1|@right1)
+D|Crossroads_09|right1|Crossroads_33|left1|B|@right1|@left1+(b:killedMawlek|@left1|@right1)
+D|Crossroads_10|left1|Crossroads_06|right1|B|@left1|@right1+(b:falseKnightDefeated|@right1|@left1+(b:hasWalljump|b:hasDoubleJump))
+D|Crossroads_10|right1|Crossroads_21|left1|B|@right1|@left1+(b:falseKnightDefeated|@right1|@left1+(b:hasWalljump|b:hasDoubleJump))
+D|Crossroads_11_alt|left1|Fungus1_01|right1|B|@left1|@right1+(i:fireballLevel>0|i:quakeLevel>0|b:hasUpwardSlash+b:hasDash)
+D|Crossroads_11_alt|right1|Crossroads_07|left2|B|@right1
+D|Crossroads_12|left1|Crossroads_35|right1|B|@left1|@right1
+D|Crossroads_12|right1|Crossroads_33|left2|B|@right1|@left1
+D|Crossroads_13|left1|Crossroads_08|right2|B|@left1|@right1
+D|Crossroads_13|right1|Crossroads_42|left1|B|@right1|@left1
+D|Crossroads_14|left1|Crossroads_39|right1|B|@left1|@*
+D|Crossroads_14|left2|Crossroads_16|right1|B|@left2|@*
+D|Crossroads_14|right1|Crossroads_48|left1|B|@right1|@*
+D|Crossroads_14|right2|Crossroads_45|left1|B|@right2|@*
+D|Crossroads_15|left1|Crossroads_03|right1|B|@left1|@right1
+D|Crossroads_15|right1|Crossroads_27|left1|B|@right1|@left1
+D|Crossroads_16|left1|Crossroads_40|right1|B|@left1|@right1|@bot1
+D|Crossroads_16|right1|Crossroads_14|left2|B|@right1|@left1|@bot1
+D|Crossroads_16|bot1|Crossroads_03|top1|B|@bot1|@left1|@right1
+D|Crossroads_18|right1|Crossroads_08|left2|B|@right1|@*
+D|Crossroads_18|right2|Crossroads_52|left1|B|@right2|@*
+D|Crossroads_18|bot1|Fungus2_06|top1|B|@bot1|@*
+D|Crossroads_19|right1|Crossroads_04|left1|B|@right1|@*
+D|Crossroads_19|top1|Crossroads_03|bot1|B|@top1|@*
+D|Crossroads_19|left1|Crossroads_42|right1|B|@left1|@*
+D|Crossroads_19|left2|Crossroads_43|right1|B|@left2|@*
+D|Crossroads_21|left1|Crossroads_10|right1|B|@left1|@*
+D|Crossroads_21|right1|Crossroads_03|left1|B|@right1|@*
+D|Crossroads_21|top1|Crossroads_22|bot1|B|@top1+(b:hasDoubleJump|b:hasWalljump)|@*+(b:hasWalljump|b:hasDoubleJump)+b:hasSuperDash
+D|Crossroads_22|bot1|Crossroads_21|top1|B|@bot1
+D|Crossroads_25|right1|Crossroads_07|left3|B|@right1|@left1
+D|Crossroads_25|left1|Crossroads_36|right1|B|@left1|@right1
+D|Crossroads_27|right1|Crossroads_46|left1|B|@right1|@*
+D|Crossroads_27|bot1|Crossroads_04|top1|B|@bot1|@*
+D|Crossroads_27|left1|Crossroads_15|right1|B|@left1|@*
+D|Crossroads_27|left2|Crossroads_31|right1|B|@left2|@*
+D|Crossroads_30|left1|Crossroads_08|right1|B|@left1
+D|Crossroads_31|right1|Crossroads_27|left2|B|@right1
+D|Crossroads_33|top1|Crossroads_07|bot1|B|@top1|@*
+D|Crossroads_33|left1|Crossroads_09|right1|B|@left1|@*+b:crossroadsMawlekWall
+D|Crossroads_33|left2|Crossroads_12|right1|B|@left2|@*
+D|Crossroads_33|right1|Crossroads_06|left1|B|@right1|@*+b:shamanPillar
+D|Crossroads_33|right2|Crossroads_08|left1|B|@right2|@*
+D|Crossroads_35|bot1|Fungus3_26|top1|B|@bot1|@right1+b:hasAcidArmour
+D|Crossroads_35|right1|Crossroads_12|left1|B|@right1|@bot1+b:hasWalljump+b:hasAcidArmour
+D|Crossroads_36|right1|Crossroads_25|left1|B|@right1|@right2
+D|Crossroads_36|right2|Crossroads_09|left1|B|@right2|@right1
+D|Crossroads_37|right1|Crossroads_49|left1|B|@right1
+D|Crossroads_38|right1|Crossroads_07|left1|B|@right1
+D|Crossroads_39|right1|Crossroads_14|left1|B|@right1|@left1
+D|Crossroads_39|left1|Crossroads_02|right1|B|@left1|@right1
+D|Crossroads_40|right1|Crossroads_16|left1|B|@right1|@left1
+D|Crossroads_40|left1|Crossroads_05|right1|B|@left1|@right1
+D|Crossroads_42|left1|Crossroads_13|right1|B|@left1|@right1
+D|Crossroads_42|right1|Crossroads_19|left1|B|@right1|@left1
+D|Crossroads_43|left1|Crossroads_49|right1|B|@left1|@right1
+D|Crossroads_43|right1|Crossroads_19|left2|B|@right1|@left1
+D|Crossroads_45|right1|Mines_01|left1|B|@right1|@left1
+D|Crossroads_45|left1|Crossroads_14|right2|B|@left1|@right1
+D|Crossroads_46|left1|Crossroads_27|right1|B|@left1|b:hasTramPass|b:hasTramPass+@left1
+D|Crossroads_46b|right1|RestingGrounds_02|left1|B|@right1|b:hasTramPass|b:hasTramPass+@right1
+D|Crossroads_ShamanTemple|left1|Crossroads_06|door1|B|@left1
+D|Crossroads_47|right1|Crossroads_03|left2|B|@right1
+D|Crossroads_48|left1|Crossroads_14|right1|B|@left1
+D|Crossroads_49|right1|Crossroads_43|left1|B|1
+D|Crossroads_49|left1|Crossroads_37|right1|B|1
+D|Crossroads_49b|right1|Ruins1_28|left1|B|1
+D|Crossroads_50|right1|RestingGrounds_06|left1|B|@right1|@left1
+D|Crossroads_50|left1|Crossroads_04|right1|B|@left1|@right1+(b:hasWalljump|b:hasDoubleJump)
+D|Crossroads_52|left1|Crossroads_18|right2|B|@left1
+D|Room_ruinhouse|left1|Crossroads_04|door1|B|@left1
+D|Room_Charm_Shop|left1|Crossroads_04|door_charmshop|B|@left1
+D|Room_Mender_House|left1|Crossroads_04|door_Mender_House|B|@left1
+D|Fungus1_01|left1|Fungus1_01b|right1|B|@left1|@right1
+D|Fungus1_01|right1|Crossroads_11_alt|left1|B|@right1|@left1
+D|Fungus1_01b|left1|Fungus1_02|right1|B|@left1|@right1
+D|Fungus1_01b|right1|Fungus1_01|left1|B|@right1|@left1
+D|Fungus1_02|left1|Fungus1_17|right1|B|@left1|(@right1|@right2)+(b:hasWalljump|b:hasDoubleJump|b:hasDash|b:hasSuperDash)
+D|Fungus1_02|right1|Fungus1_01b|left1|B|@right1|@left1|@right2
+D|Fungus1_02|right2|Fungus1_06|left1|B|@right2|@left1|@right1
+D|Fungus1_03|left1|Fungus1_31|right1|B|@left1|@right1|@bot1
+D|Fungus1_03|right1|Fungus1_17|left1|B|@right1|@left1|@bot1
+D|Fungus1_03|bot1|Fungus1_05|top1|B|@bot1|@left1|@right1
+D|Fungus1_04|left1|Fungus1_25|right1|B|@left1|@right1+(b:hornet1Defeated|@right1)+(b:hasDash|b:hasSuperDash|b:hasDoubleJump|b:hasAcidArmour)
+D|Fungus1_04|right1|Fungus1_21|left1|B|@right1|@left1+(b:hasDash|b:hasDoubleJump|b:hasSuperDash+b:hasWalljump|b:hasWalljump+(b:hasAcidArmour|b:hasDash))
+D|Fungus1_05|right1|Fungus1_14|left1|B|@right1|@bot1|@top1
+D|Fungus1_05|bot1|Fungus1_10|top1|B|@bot1|@right1|@top1
+D|Fungus1_05|top1|Fungus1_03|bot1|B|@top1|@right1|@bot1
+D|Fungus1_06|left1|Fungus1_02|right2|B|@left1|@bot1
+D|Fungus1_06|bot1|Fungus1_07|top1|B|@bot1|@left1
+D|Fungus1_07|top1|Fungus1_06|bot1|B|@top1|@left1|@right1
+D|Fungus1_07|left1|Fungus1_19|right1|B|@left1|@top1|@right1
+D|Fungus1_07|right1|Fungus1_08|left1|B|@right1|@top1|@left1
+D|Fungus1_08|left1|Fungus1_07|right1|B|@left1
+D|Fungus1_09|left1|Fungus1_15|right1|B|@left1|@right1+b:hasWalljump+(b:hasSuperDash+b:hasWalljump+(b:hasDash|b:hasDoubleJump)|b:hasDoubleJump+b:hasDash)
+D|Fungus1_09|right1|Fungus1_30|left1|B|@right1|@left1+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)
+D|Fungus1_10|left1|Fungus1_30|right1|B|@left1|@right1|@top1
+D|Fungus1_10|right1|Fungus1_19|left1|B|@right1|@left1|@top1
+D|Fungus1_10|top1|Fungus1_05|bot1|B|@top1|@left1|@right1
+D|Fungus1_11|top1|Fungus1_19|bot1|B|@top1|@*
+D|Fungus1_11|right1|Fungus1_34|left1|B|@right1|@*
+D|Fungus1_11|right2|Fungus1_37|left1|B|@right2|@*
+D|Fungus1_11|left1|Fungus1_29|right1|B|@left1|@*+(b:hasWalljump|b:hasDoubleJump|b:hasSuperDash|b:hasDash)
+D|Fungus1_11|bot1|Fungus3_01|top1|B|@bot1|@*
+D|Fungus1_12|left1|Fungus1_13|right1|B|@left1|@right1
+D|Fungus1_12|right1|Fungus1_29|left1|B|@right1|@left1
+D|Fungus1_13|right1|Fungus1_12|left1|B|@right1
+D|Fungus1_13|left1|Fungus3_22|right1|B|@left1
+D|Fungus1_14|left1|Fungus1_05|right1|B|@left1
+D|Fungus1_15|door1|Room_nailmaster_02|left1|B|@door1|@right1+(b:hasWalljump+b:hasDoubleJump|b:hasSuperDash+(b:hasWalljump|b:hasDoubleJump)|b:hasDash+(b:hasWalljump|b:hasDoubleJump))
+D|Fungus1_15|right1|Fungus1_09|left1|B|@right1|@door1
+D|Fungus1_16_alt|right1|Fungus1_22|left1|B|@right1
+D|Fungus1_17|left1|Fungus1_03|right1|B|@left1|@right1
+D|Fungus1_17|right1|Fungus1_02|left1|B|@right1|@left1
+D|Fungus1_19|left1|Fungus1_10|right1|B|@left1|@right1|@bot1
+D|Fungus1_19|right1|Fungus1_07|left1|B|@right1|@left1|@bot1
+D|Fungus1_19|bot1|Fungus1_11|top1|B|@bot1|@left1|@right1
+D|Fungus1_20_v02|bot1|Fungus1_21|top1|B|@bot1|@bot2|@right1
+D|Fungus1_20_v02|bot2|Fungus1_32|top1|B|@bot2|@bot1|@right1
+D|Fungus1_20_v02|right1|Fungus1_28|left2|B|@right1|@bot1|@bot2
+D|Fungus1_21|bot1|Fungus1_22|top1|B|@bot1|@*
+D|Fungus1_21|top1|Fungus1_20_v02|bot1|B|@top1|@*
+D|Fungus1_21|left1|Fungus1_04|right1|B|@left1|@*
+D|Fungus1_21|right1|Fungus1_32|left1|B|@right1|@*
+D|Fungus1_22|bot1|Fungus1_30|top1|B|@bot1|@top1|@left1
+D|Fungus1_22|top1|Fungus1_21|bot1|B|@top1|@left1
+D|Fungus1_22|left1|Fungus1_16_alt|right1|B|@left1|@top1
+D|Fungus1_23|left1|Fungus3_48|right2|B|@left1|@right1
+D|Fungus1_23|right1|Fungus3_13|left1|B|@right1|@left1
+D|Fungus1_24|left1|Fungus3_05|right1|B|@left1
+D|Fungus1_25|right1|Fungus1_04|left1|B|@right1|@left1
+D|Fungus1_25|left1|Fungus1_26|right1|B|@left1|@right1
+D|Fungus1_26|right1|Fungus1_25|left1|B|@right1|@door_SlugShrine|@left1+b:hasAcidArmour
+D|Fungus1_26|left1|Fungus1_Slug|right1|B|@left1|(@right1|@door_SlugShrine)+b:hasAcidArmour+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus1_26|door_SlugShrine|Room_Slug_Shrine|left1|B|@door_SlugShrine|@right1|@left1+b:hasAcidArmour
+D|Fungus1_28|left1|Cliffs_01|right3|B|@left1|@left2+((b:hasWalljump|b:hasDoubleJump+b:hasWalljump)+(@left1|@left2+(b:hasWalljump|b:hasDoubleJump|b:hasDash|b:hasSuperDash))+(i:fireballLevel>0|i:quakeLevel>0|b:hasUpwardSlash+b:hasDash)|b:hasDoubleJump+b:hasWalljump)
+D|Fungus1_28|left2|Fungus1_20_v02|right1|B|@left2|@left1
+D|Fungus1_29|left1|Fungus1_12|right1|B|@left1|@right1
+D|Fungus1_29|right1|Fungus1_11|left1|B|@right1|@left1
+D|Fungus1_30|top1|Fungus1_22|bot1|B|@top1|@*
+D|Fungus1_30|top3|Fungus1_31|bot1|B|@top3|@*
+D|Fungus1_30|left1|Fungus1_09|right1|B|@left1|@*
+D|Fungus1_30|right1|Fungus1_10|left1|B|@right1|@*
+D|Fungus1_31|top1|Fungus1_32|bot1|B|@top1|@bot1|@right1
+D|Fungus1_31|bot1|Fungus1_30|top3|B|@bot1|@top1|@right1
+D|Fungus1_31|right1|Fungus1_03|left1|B|@right1|@top1|@bot1
+D|Fungus1_32|bot1|Fungus1_31|top1|B|@bot1|@top1|@left1
+D|Fungus1_32|top1|Fungus1_20_v02|bot2|B|@top1|@bot1|@left1
+D|Fungus1_32|left1|Fungus1_21|right1|B|@left1|@bot1|@top1
+D|Fungus1_34|door1|Fungus1_35|left1|B|@door1|@left1
+D|Fungus1_34|left1|Fungus1_11|right1|B|@left1|@door1
+D|Fungus1_35|left1|Fungus1_34|door1|B|@left1|@right1+b:hasLantern
+D|Fungus1_35|right1|Fungus1_36|left1|B|@right1|@left1+b:hasLantern
+D|Fungus1_36|left1|Fungus1_35|right1|B|@left1
+D|Fungus1_37|left1|Fungus1_11|right2|B|@left1
+D|Fungus1_Slug|right1|Fungus1_26|left1|B|@right1
+D|Room_Slug_Shrine|left1|Fungus1_26|door_SlugShrine|B|@left1
+D|Room_nailmaster_02|left1|Fungus1_15|door1|B|@left1
+D|Fungus3_01|top1|Fungus1_11|bot1|B|@top1|@*
+D|Fungus3_01|right1|Fungus3_25|left1|B|@right1|@*
+D|Fungus3_01|left1|Fungus3_24|right1|B|@left1|@*
+D|Fungus3_01|right2|Fungus3_02|left1|B|@right2|@*
+D|Fungus3_02|left1|Fungus3_01|right2|B|@left1|@*
+D|Fungus3_02|left2|Fungus3_03|right1|B|@left2|@*
+D|Fungus3_02|left3|Fungus3_35|right1|B|@left3|@*
+D|Fungus3_02|right1|Fungus3_47|left1|B|@right1
+D|Fungus3_02|right2|Fungus2_01|left1|B|@right2|@*
+D|Fungus3_03|right1|Fungus3_02|left2|B|@right1|@left1+b:hasAcidArmour
+D|Fungus3_03|left1|Fungus3_34|right1|B|@left1|@right1+b:hasAcidArmour
+D|Fungus3_24|right1|Fungus3_01|left1|B|@right1|@left1|@top1
+D|Fungus3_24|left1|Fungus3_44|right1|B|@left1|@right1|@top1
+D|Fungus3_24|top1|Fungus3_30|bot1|B|@top1|@right1|@left1
+D|Fungus3_25|right1|Fungus3_25b|left1|B|@right1|@left1+b:hasShadowDash+b:hasDash
+D|Fungus3_25|left1|Fungus3_01|right1|B|@left1|@right1+b:hasShadowDash+b:hasDash
+D|Fungus3_25b|right1|Fungus3_26|left2|B|@right1|@left1
+D|Fungus3_25b|left1|Fungus3_25|right1|B|@left1|@right1
+D|Fungus3_26|top1|Crossroads_35|bot1|B|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_26|left1|Fungus3_28|right1|B|@left1|@*
+D|Fungus3_26|left2|Fungus3_25b|right1|B|@left2|@*
+D|Fungus3_26|left3|Fungus3_27|right1|B|@left3|@*
+D|Fungus3_26|right1|Fungus2_33|left1|B|@right1|@*
+D|Fungus3_27|left1|Fungus3_47|right1|B|@left1|@right1
+D|Fungus3_27|right1|Fungus3_26|left3|B|@right1|@left1
+D|Fungus3_28|right1|Fungus3_26|left1|B|@right1
+D|Fungus3_30|bot1|Fungus3_24|top1|B|@bot1
+D|Fungus3_35|right1|Fungus3_02|left3|B|@right1
+D|Fungus3_44|bot1|Fungus3_34|top1|B|@bot1|@*+b:hasShadowDash+b:hasDash
+D|Fungus3_44|door1|Room_Fungus_Shaman|left1|B|@door1|@*+b:hasWalljump
+D|Fungus3_44|right1|Fungus3_24|left1|B|@right1|@*
+D|Fungus3_47|left1|Fungus3_02|right1|B|@left1|@*
+D|Fungus3_47|right1|Fungus3_27|left1|B|@right1|@*
+D|Fungus3_47|door1|Fungus3_archive|left1|B|@door1|@*
+D|Room_Fungus_Shaman|left1|Fungus3_44|door1|B|@left1
+D|Fungus3_archive|left1|Fungus3_47|door1|B|@left1|@bot1
+D|Fungus3_archive|bot1|Fungus3_archive_02|top1|B|@bot1|@left1
+D|Fungus3_archive_02|top1|Fungus3_archive|bot1|B|@top1
+D|Fungus2_01|left1|Fungus3_02|right2|B|@left1|@*
+D|Fungus2_01|left2|Fungus2_02|right1|B|@left2|@*
+D|Fungus2_01|left3|Fungus2_34|right1|B|@left3|@*
+D|Fungus2_01|right1|Fungus2_03|left1|B|@right1|@*+(b:hasDash|b:hasWalljump|b:hasDoubleJump|b:hasSuperDash)
+D|Fungus2_02|right1|Fungus2_01|left2|B|@right1
+D|Fungus2_34|right1|Fungus2_01|left3|B|@right1
+D|Fungus2_03|left1|Fungus2_01|right1|B|@left1|@*
+D|Fungus2_03|bot1|Fungus2_18|top1|B|@bot1|@*
+D|Fungus2_03|right1|Fungus2_04|left1|B|@right1|@*
+D|Fungus2_04|top1|Fungus2_05|bot1|B|@top1|@right1
+D|Fungus2_04|right1|Fungus2_28|left1|B|@right1|@top1
+D|Fungus2_04|left1|Fungus2_03|right1|B|@left1|@*
+D|Fungus2_04|right2|Fungus2_28|left2|B|@right2|@*
+D|Fungus2_05|bot1|Fungus2_04|top1|B|@bot1|@right1+(@bot1|@right1)
+D|Fungus2_05|right1|Fungus2_06|left1|B|@right1|@bot1+(@bot1|@right1)
+D|Fungus2_06|top1|Crossroads_18|bot1|B|@top1|@right1
+D|Fungus2_06|left1|Fungus2_05|right1|B|@left1|@*
+D|Fungus2_06|left2|Fungus2_33|right1|B|@left2|@*+b:hasAcidArmour
+D|Fungus2_06|right1|Fungus2_26|left1|B|@right1|@*+(b:hasAcidArmour|b:hasDash|b:hasDoubleJump|b:hasSuperDash)|@top1
+D|Fungus2_06|right2|Fungus2_07|left1|B|@right2|@*
+D|Fungus2_07|left1|Fungus2_06|right2|B|@left1|@right1+(b:hasWalljump|b:hasDash|b:hasDoubleJump|b:hasAcidArmour)
+D|Fungus2_07|right1|Fungus2_08|left1|B|@right1|@left1
+D|Fungus2_08|left1|Fungus2_07|right1|B|@left1|@left2|@right1
+D|Fungus2_08|left2|Fungus2_09|right1|B|@left2|@left1|@right1
+D|Fungus2_08|right1|Fungus2_32|left1|B|@right1|@left1|@left2
+D|Fungus2_09|left1|Fungus2_10|right1|B|@left1|@right1
+D|Fungus2_09|right1|Fungus2_08|left2|B|@right1|@left1
+D|Fungus2_10|right1|Fungus2_09|left1|B|@right1|@right2|@bot1
+D|Fungus2_10|right2|Fungus2_21|left1|B|@right2|@right1|@bot1
+D|Fungus2_10|bot1|Fungus2_11|top1|B|@bot1|@right1|@right2
+D|Fungus2_11|top1|Fungus2_10|bot1|B|@top1|@*
+D|Fungus2_11|left1|Fungus2_18|right1|B|@left1|@*
+D|Fungus2_11|left2|Fungus2_17|right1|B|@left2|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus2_11|right1|Fungus2_12|left1|B|@right1|@*
+D|Fungus2_12|left1|Fungus2_11|right1|B|@left1|@bot1+(b:hasWalljump|b:hasDoubleJump|b:hasDash)
+D|Fungus2_12|bot1|Fungus2_13|top1|B|@bot1|@left1
+D|Fungus2_13|top1|Fungus2_12|bot1|B|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus2_13|left2|Fungus2_14|right1|B|@left2|@*
+D|Fungus2_13|left3|Fungus2_23|right1|B|@left3|@*+(b:hasDash|b:hasSuperDash|b:hasWalljump|b:hasDoubleJump|b:hasAcidArmour)
+D|Fungus2_14|top1|Fungus2_17|bot1|B|@top1+b:hasWalljump|@*+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Fungus2_14|right1|Fungus2_13|left2|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump|b:hasAcidArmour|b:hasSuperDash)
+D|Fungus2_14|bot3|Fungus2_15|top3|B|@bot3|@top1+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+(b:hasDash|b:hasSuperDash))
+D|Fungus2_15|top3|Fungus2_14|bot3|B|@top3|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus2_15|right1|Fungus2_31|left1|B|@right1|@*+b:hasWalljump
+D|Fungus2_15|left1|Fungus2_25|right1|B|@left1|(@top3|@right1)+(b:defeatedMantisLords|@top3|@right1|@left1)
+D|Fungus2_17|left1|Fungus2_29|right1|B|@left1|@*+b:hasWalljump|@right1+(b:hasDash|b:hasDoubleJump)
+D|Fungus2_17|right1|Fungus2_11|left2|B|@right1|@*+(b:hasWalljump|b:hasWalljump+(b:hasDash|b:hasSuperDash))|@left1+b:hasDoubleJump
+D|Fungus2_17|bot1|Fungus2_14|top1|B|@bot1|@*
+D|Fungus2_18|right1|Fungus2_11|left1|B|@right1
+D|Fungus2_18|bot1|Fungus2_19|top1|B|@bot1|@*+b:hasWalljump
+D|Fungus2_18|top1|Fungus2_03|bot1|B|@top1|@*
+D|Fungus2_19|top1|Fungus2_18|bot1|B|@top1|@left1+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus2_19|left1|Fungus2_20|right1|B|@left1|@top1+(b:hasWalljump|b:hasDoubleJump+b:hasDash)
+D|Fungus2_20|right1|Fungus2_19|left1|B|@right1|@*
+D|Fungus2_20|left1|Deepnest_01|right1|B|@left1|@*
+D|Fungus2_21|right1|Ruins1_01|left1|B|@right1|@*+b:hasCityKey
+D|Fungus2_21|left1|Fungus2_10|right2|B|@left1|@*
+D|Fungus2_23|right1|Fungus2_13|left3|B|@right1|@*
+D|Fungus2_23|right2|Waterways_09|left1|B|@right2
+D|Fungus2_26|left1|Fungus2_06|right1|B|@left1
+D|Fungus2_28|left1|Fungus2_04|right1|B|@left1|@left2
+D|Fungus2_28|left2|Fungus2_04|right2|B|@left2|@left1
+D|Fungus2_29|right1|Fungus2_17|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)|@*
+D|Fungus2_29|bot1|Fungus2_30|top1|B|@bot1|@*
+D|Fungus2_30|bot1|Fungus2_25|top2|I|@bot1|@top1
+D|Fungus2_30|top1|Fungus2_29|bot1|B|@top1+b:hasWalljump
+D|Fungus2_31|left1|Fungus2_15|right1|B|@left1
+D|Fungus2_32|left1|Fungus2_08|right1|B|@left1
+D|Fungus2_33|right1|Fungus2_06|left2|B|@right1|@left1
+D|Fungus2_33|left1|Fungus3_26|right1|B|@left1|@right1
+D|Deepnest_01|right1|Fungus2_20|left1|B|@right1|@*
+D|Deepnest_01|bot1|Deepnest_01b|top1|B|@bot1
+D|Deepnest_01|bot2|Deepnest_01b|top2|I|@bot2|@*
+D|Deepnest_01|left1|Fungus3_39|right1|B|@left1|@*
+D|Deepnest_01b|top1|Deepnest_01|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+b:hasWalljump+b:hasDoubleJump|@right1+b:hasWalljump
+D|Deepnest_01b|top2|||O|0
+D|Deepnest_01b|right1|Deepnest_02|left1|B|@right1
+D|Deepnest_01b|right2|Deepnest_02|left2|B|@right2|@top1|@top2|@*+(b:hasDoubleJump|b:hasDash|b:hasSuperDash)
+D|Deepnest_01b|bot1|Deepnest_17|top1|B|@bot1|@*
+D|Deepnest_02|left1|Deepnest_01b|right1|B|@left1|@*+b:hasWalljump
+D|Deepnest_02|left2|Deepnest_01b|right2|B|@left2|@*
+D|Deepnest_02|right1|Deepnest_36|left1|B|@right1|@left1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_03|right1|Deepnest_30|left1|B|@right1|@*
+D|Deepnest_03|left1|Deepnest_34|right1|B|@left1|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_03|top1|Deepnest_33|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@left1+b:hasWalljump|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_03|left2|Deepnest_31|right1|B|@left2|@*+(b:hasSuperDash|b:hasDoubleJump)
+D|Deepnest_09|left1|Deepnest_10|right1|B|@left1
+D|Deepnest_10|right1|Deepnest_09|left1|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump)|@door1+(b:hasWalljump|b:hasDash|b:hasSuperDash)
+D|Deepnest_10|right2|Deepnest_41|left1|B|@right2|@*
+D|Deepnest_10|right3|Deepnest_41|left2|B|@right3|@*
+D|Deepnest_10|door1|Deepnest_Spider_Town|left1|B|@door1|@*+(b:hasWalljump|b:hasDoubleJump)|@right1
+D|Deepnest_10|door2|Room_spider_small|left1|B|@door2|@*+(b:hasWalljump|b:hasDoubleJump|b:hasDash)|@door1|@right1
+D|Room_spider_small|left1|Deepnest_10|door2|B|@left1
+D|Deepnest_Spider_Town|left1|Deepnest_10|door1|B|@left1
+D|Deepnest_14|right1|Deepnest_17|left1|B|@right1|@*+(b:hasWalljump|b:hasWalljump+b:hasSuperDash|b:hasDoubleJump|b:hasDash)|@left1
+D|Deepnest_14|left1|Deepnest_26|right1|B|@left1|@*+(b:hasDoubleJump|b:hasWalljump|b:hasDash|b:hasWalljump+b:hasSuperDash)
+D|Deepnest_14|bot1|Deepnest_33|top1|B|@bot1|@*
+D|Deepnest_14|bot2|Deepnest_33|top2|B|@bot2|@*
+D|Deepnest_16|left1|Deepnest_17|right1|B|@left1|@bot1+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)
+D|Deepnest_16|bot1|Fungus2_25|top1|B|@bot1
+D|Deepnest_17|left1|Deepnest_14|right1|B|@left1|@*
+D|Deepnest_17|right1|Deepnest_16|left1|B|@right1|@*
+D|Deepnest_17|top1|Deepnest_01b|bot1|B|@top1|@*
+D|Deepnest_17|bot1|Deepnest_30|top1|B|@bot1|@*
+D|Fungus2_25|top1|Deepnest_16|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|(@top2|@right1)+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus2_25|top2|||O|0
+D|Fungus2_25|right1|Fungus2_15|left1|B|@right1|(@top1|@top2)+b:defeatedMantisLords
+D|Deepnest_26|left1|Deepnest_26b|right1|B|@left1
+D|Deepnest_26|left2|Deepnest_26b|right2|B|@left2|@*+b:hasWalljump
+D|Deepnest_26|right1|Deepnest_14|left1|B|@right1|@*
+D|Deepnest_26|bot1|Deepnest_35|top1|B|@bot1|@*
+D|Deepnest_26b|right2|Deepnest_26|left2|B|@right2
+D|Deepnest_26b|right1|Deepnest_26|left1|B|@right1|@right2+(b:hasDoubleJump|b:hasWalljump+b:hasDash)
+D|Deepnest_30|left1|Deepnest_03|right1|B|@left1|@right1|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_30|top1|Deepnest_17|bot1|B|@top1
+D|Deepnest_30|right1|Deepnest_37|left1|B|@right1|@left1|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_31|right1|Deepnest_03|left2|B|@right1|@right2+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+b:hasDash)
+D|Deepnest_31|right2|Deepnest_32|left1|B|@right2|@right1+b:hasWalljump
+D|Deepnest_32|left1|Deepnest_31|right2|B|@left1
+D|Deepnest_33|top1|Deepnest_14|bot1|B|@top1
+D|Deepnest_33|top2|Deepnest_14|bot2|B|@top2|(@top1|@bot1)+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_33|bot1|Deepnest_03|top1|B|@bot1|@top1|@top2
+D|Deepnest_34|left1|Deepnest_39|right1|B|@left1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_34|right1|Deepnest_03|left1|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump|b:hasDash)
+D|Deepnest_34|top1|Deepnest_35|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasDoubleJump+(b:hasWalljump|b:hasWalljump+b:hasDash))
+D|Deepnest_35|left1|Deepnest_40|right1|B|@left1|@*
+D|Deepnest_35|top1|Deepnest_26|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+b:hasWalljump
+D|Deepnest_35|bot1|Deepnest_34|top1|B|@bot1|@*
+D|Deepnest_36|left1|Deepnest_02|right1|B|@left1
+D|Deepnest_37|left1|Deepnest_30|right1|B|@left1|@*
+D|Deepnest_37|right1|Abyss_03_b|left1|B|@right1|@*
+D|Deepnest_37|top1|Deepnest_38|bot1|B|@top1|@*
+D|Deepnest_37|bot1|Deepnest_44|top1|B|@bot1|@*
+D|Deepnest_38|bot1|Deepnest_37|top1|B|@bot1
+D|Deepnest_39|left1|Deepnest_41|right1|B|@left1|@top1+b:hasLantern+(b:hasDash|b:hasSuperDash|b:hasWalljump|b:hasDoubleJump)|@door1+b:hasLantern+(b:hasWalljump|b:hasWalljump+(b:hasDoubleJump|b:hasDash|b:hasSuperDash))|@right1+b:hasLantern+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_39|top1|Deepnest_42|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@left1+b:hasLantern+(b:hasDoubleJump|b:hasWalljump+(b:hasDash|b:hasWalljump))|@door1+b:hasLantern+(b:hasWalljump+b:hasDoubleJump|b:hasWalljump|b:hasWalljump+(b:hasDash|b:hasSuperDash)+b:hasDash)|@right1+b:hasLantern+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_39|door1|Deepnest_45_v02|left1|B|@door1|(@left1|@top1|@right1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump))+b:hasLantern+(b:hasDash|b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|Deepnest_39|right1|Deepnest_34|left1|B|@right1|(@left1|@top1|@door1)+b:hasLantern
+D|Deepnest_40|right1|Deepnest_35|left1|B|@right1
+D|Deepnest_41|right1|Deepnest_39|left1|B|@right1|@left1+b:hasLantern+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)|@left2+b:hasLantern+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_41|left1|Deepnest_10|right2|B|@left1|@right1+b:hasLantern+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)|@left2+b:hasLantern+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_41|left2|Deepnest_10|right3|B|@left2
+D|Deepnest_42|bot1|Deepnest_39|top1|B|@bot1|@*
+D|Deepnest_42|left1|Room_Mask_Maker|right1|B|@left1|@*
+D|Deepnest_42|top1|Deepnest_43|bot1|B|@top1|@*+b:hasDoubleJump
+D|Deepnest_43|bot1|Deepnest_42|top1|B|@bot1|(@left1|@right1)+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_43|left1|Fungus3_50|right1|B|@left1|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_43|right1|Fungus3_08|left1|B|@left1|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_44|top1|Deepnest_37|bot1|B|@top1
+D|Deepnest_45_v02|left1|Deepnest_39|door1|B|@left1
+D|Room_Mask_Maker|right1|Deepnest_42|left1|B|@right1
+D|Deepnest_East_01|bot1|Abyss_03_c|top1|B|@bot1|@right1|@top1
+D|Deepnest_East_01|right1|Hive_03_c|left1|B|@right1
+D|Deepnest_East_01|top1|Deepnest_East_02|bot1|B|@top1|@bot1+(b:hasWalljump|b:hasDoubleJump)|@right1+(b:hasDash|b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_02|bot1|Deepnest_East_01|top1|B|@bot1|@*
+D|Deepnest_East_02|bot2|Hive_03|top1|B|@bot2|@*+i:quakeLevel>0+SP+b:hasAcidArmour
+D|Deepnest_East_02|top1|Waterways_14|bot2|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_02|right1|Deepnest_East_03|left2|B|@right1|@*
+D|Deepnest_East_03|left1|Ruins2_07|right1|B|@left1|@*
+D|Deepnest_East_03|left2|Deepnest_East_02|right1|B|@left2
+D|Deepnest_East_03|top1|Deepnest_East_07|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+b:hasWalljump
+D|Deepnest_East_03|top2|||O|0
+D|Deepnest_East_03|right1|Deepnest_East_04|left1|B|@right1|@*+(b:hasWalljump+b:hasSuperDash|b:hasWalljump|b:hasDoubleJump|b:hasDash)|@top2
+D|Deepnest_East_03|right2|Deepnest_East_06|left1|B|@right2|@*
+D|Deepnest_East_04|left1|Deepnest_East_03|right1|B|@left1|@*+b:hasAcidArmour
+D|Deepnest_East_04|left2|Deepnest_East_07|right1|B|@left2|@*+(b:hasWalljump|b:hasDoubleJump)|@right2
+D|Deepnest_East_04|right2|Deepnest_East_15|left1|B|@right2|(@*+(b:hasWalljump|b:hasDoubleJump)|@left2)+b:hasDoubleJump
+D|Deepnest_East_04|right1|Deepnest_East_11|left1|B|@right1|@*
+D|Deepnest_East_06|top1|Deepnest_East_18|bot1|B|@top1+b:hasWalljump|@left1+b:hasWalljump|(@bot1|@door1|@right1)+b:hasWalljump
+D|Deepnest_East_06|left1|Deepnest_East_03|right2|B|@left1|@top1|(@bot1|@door1|@right1)+b:hasWalljump
+D|Deepnest_East_06|bot1|Deepnest_East_14b|top1|B|@bot1
+D|Deepnest_East_06|door1|Room_nailmaster_03|left1|B|@door1|@right1|@left1+b:hasWalljump|(@top1|@bot1)+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_06|right1|Deepnest_East_16|left1|B|@right1|@door1|@left1+b:hasWalljump|(@top1|@bot1)+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_07|bot1|Deepnest_East_03|top1|B|@bot1
+D|Deepnest_East_07|bot2|Deepnest_East_03|top2|I|@bot2|@*
+D|Deepnest_East_07|left1|Deepnest_East_08|right1|B|@left1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_07|left2|Ruins2_11_b|right1|B|@left2|@*
+D|Deepnest_East_07|right1|Deepnest_East_04|left2|B|@right1|@*
+D|Deepnest_East_08|right1|Deepnest_East_07|left1|B|@right1|@top1
+D|Deepnest_East_08|top1|Deepnest_East_09|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@right1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_09|right1|Room_Colosseum_01|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_09|left1|Ruins2_10b|right1|B|@left1|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_09|bot1|Deepnest_East_08|top1|B|@bot1|@right1
+D|Deepnest_East_10|left1|Deepnest_East_18|right2|B|@left1
+D|Deepnest_East_11|right1|Deepnest_East_12|left1|B|@right1|@top1+(@top1|@right1+b:hasWalljump|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump)|(@left1|@bot1)+b:hasDoubleJump
+D|Deepnest_East_11|left1|Deepnest_East_04|right1|B|@left1|@top1+(@top1|@right1+b:hasWalljump|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump)|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_11|top1|Deepnest_East_13|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)+(@top1|@right1+b:hasWalljump|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump)|@right1+b:hasWalljump+(@top1|@right1+b:hasWalljump|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump)|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump+(@top1|@right1+b:hasWalljump|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump)
+D|Deepnest_East_11|bot1|Deepnest_East_18|top1|B|@bot1|@left1|@top1+(@top1|@right1+b:hasWalljump|(@left1|@bot1)+b:hasDoubleJump+b:hasWalljump)|@right1
+D|Deepnest_East_12|right1|Deepnest_East_Hornet|left1|B|@right1|@left1
+D|Deepnest_East_12|left1|Deepnest_East_11|right1|B|@left1|@right1
+D|Deepnest_East_13|bot1|Deepnest_East_11|top1|B|@bot1
+D|Deepnest_East_14|top2|Deepnest_East_16|bot1|B|@top2+b:hasWalljump
+D|Deepnest_East_14|left1|Deepnest_East_14b|right1|B|@left1|@top2+i:quakeLevel>0+SP+(b:hasWalljump|b:hasDoubleJump)+b:hasDash|@door1+b:hasDash
+D|Deepnest_East_14|door1|Deepnest_East_17|left1|B|@door1|@top2+i:quakeLevel>0+SP+(b:hasWalljump|b:hasDoubleJump)+b:hasDash|@left1+b:hasDash
+D|Deepnest_East_14b|right1|Deepnest_East_14|left1|B|@right1|@top1
+D|Deepnest_East_14b|top1|Deepnest_East_06|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@right1+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_15|left1|Deepnest_East_04|right2|B|@left1
+D|Deepnest_East_16|left1|Deepnest_East_06|right1|B|@left1|@bot1
+D|Deepnest_East_16|bot1|Deepnest_East_14|top2|B|@bot1|@left1+(@left1|@bot1)+i:quakeLevel>0+SP
+D|Deepnest_East_17|left1|Deepnest_East_14|door1|B|@left1
+D|Deepnest_East_18|top1|Deepnest_East_11|bot1|B|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Deepnest_East_18|bot1|Deepnest_East_06|top1|B|@bot1|@*
+D|Deepnest_East_18|right2|Deepnest_East_10|left1|B|@right2|@*+(b:hasWalljump|b:hasDoubleJump)+b:hasShadowDash+b:hasDash
+D|Room_nailmaster_03|left1|Deepnest_East_06|door1|B|@left1
+D|Deepnest_East_Hornet|left1|Deepnest_East_12|right1|B|@left1
+D|Deepnest_East_Hornet|left2|Room_Wyrm|right1|B|@left2|@left1+(b:hornetOutskirtsDefeated|@left1)
+D|Room_Wyrm|right1|Deepnest_East_Hornet|left2|B|@right1
+D|GG_Lurker|left1|Room_Colosseum_Spectate|right1|B|@left1
+D|Hive_01|left1|Abyss_03_c|right1|B|@left1|@right1
+D|Hive_01|right1|Hive_02|left2|B|@right1|@left1+b:hasWalljump+b:hasDoubleJump
+D|Hive_01|right2|Hive_02|left3|B|@right2
+D|Hive_02|left1|Hive_03_c|right3|B|@left1|(@left2|@left3)+(b:hasWalljump|b:hasDoubleJump|b:hasDash+b:hasWalljump)
+D|Hive_02|left2|Hive_01|right1|B|@left2|(@left1|@left3)+(b:hasWalljump|b:hasWalljump+(b:hasDash|b:hasSuperDash)|b:hasDoubleJump)
+D|Hive_02|left3|Hive_01|right2|B|@left3|@left2|@left1
+D|Hive_03_c|left1|Deepnest_East_01|right1|B|@left1|@*+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+(b:hasDash|b:hasSuperDash))
+D|Hive_03_c|right2|Hive_04|left2|B|@right2
+D|Hive_03_c|right3|Hive_02|left1|B|@right3|@*
+D|Hive_03_c|top1|Hive_03|bot1|B|@top1|@*+(b:hasWalljump|b:hasDoubleJump|b:hasDash+b:hasWalljump)|@right2+b:hasDash
+D|Hive_03|bot1|Hive_03_c|top1|B|@bot1|@right1
+D|Hive_03|right1|Hive_04|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+b:hasDash)
+D|Hive_03|top1|Deepnest_East_02|bot2|B|@top1
+D|Hive_04|left1|Hive_03|right1|B|@left1|@right1+(b:hasWalljump+b:hasDash|b:hasDoubleJump)
+D|Hive_04|left2|Hive_03_c|right2|B|@left2|@left1|@right1
+D|Hive_04|right1|Hive_05|left1|B|@right1|@left1+(b:hasWalljump+b:hasDash|b:hasDoubleJump)
+D|Hive_05|left1|Hive_04|right1|B|@left1
+D|Room_Colosseum_01|left1|Deepnest_East_09|right1|B|@left1|@bot1
+D|Room_Colosseum_01|bot1|Room_Colosseum_02|top1|B|@bot1|@left1
+D|Room_Colosseum_02|top1|Room_Colosseum_01|bot1|B|@top1+b:hasWalljump|@top2+b:hasWalljump
+D|Room_Colosseum_02|top2|Room_Colosseum_Spectate|bot1|B|@top2+b:hasWalljump|@top1+b:hasWalljump
+D|Room_Colosseum_Spectate|bot1|Room_Colosseum_02|top2|B|@bot1|@right1
+D|Room_Colosseum_Spectate|right1|GG_Lurker|left1|B|@right1|@bot1
+D|Abyss_01|left1|Waterways_05|right1|B|@left1|@right1+b:dungDefenderWallBroken|@*+b:dungDefenderWallBroken+(b:hasWalljump+(b:hasDash|b:hasSuperDash)|b:hasWalljump+b:hasDash|b:hasDoubleJump)
+D|Abyss_01|left2|Waterways_06|right1|B|@left2|@right2+b:hasSuperDash
+D|Abyss_01|left3|Abyss_02|right1|B|@left3|@*
+D|Abyss_01|right1|Ruins2_04|left2|B|@right1|@*+(b:hasWalljump+(b:hasDash|b:hasSuperDash)|b:hasWalljump+b:hasDoubleJump|b:hasWalljump+(b:hasDoubleJump|b:hasDash))|@left1+b:hasWalljump+b:hasSuperDash
+D|Abyss_01|right2|Waterways_07|left1|B|@right2|@left2+b:hasSuperDash
+D|Abyss_02|right1|Abyss_01|left3|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)+(b:hasWalljump|b:hasDoubleJump|b:hasDash|b:hasSuperDash)
+D|Abyss_02|bot1|Abyss_03|top1|B|@bot1|@right1
+D|Abyss_03|bot1|Abyss_17|top1|B|@bot1|@*|b:hasTramPass|b:hasTramPass+@*
+D|Abyss_03|bot2|Abyss_04|top1|B|@bot2|@*|b:hasTramPass|b:hasTramPass+@*
+D|Abyss_03|top1|Abyss_02|bot1|B|@top1|@*|b:hasTramPass|b:hasTramPass+@*
+D|Abyss_03_b|left1|Deepnest_37|right1|B|@left1|@*|b:hasTramPass|b:hasTramPass+@*
+D|Abyss_03_c|right1|Hive_01|left1|B|@right1|@*|b:hasTramPass|b:hasTramPass+@*
+D|Abyss_03_c|top1|Deepnest_East_01|bot1|B|@top1|(@*|b:hasTramPass|b:hasTramPass+@*)+(b:hasWalljump|b:hasDoubleJump)
+D|Abyss_04|top1|Abyss_03|bot2|B|@top1|@*+b:hasWalljump
+D|Abyss_04|left1|Abyss_18|right1|B|@left1|@*
+D|Abyss_04|bot1|Abyss_06_Core|top1|B|@bot1|@*
+D|Abyss_04|right1|Abyss_05|left1|B|@right1|@*+b:hasWalljump+b:hasDoubleJump
+D|Abyss_05|left1|Abyss_04|right1|B|@left1|@*
+D|Abyss_05|right1|Abyss_22|left1|B|@right1|@*
+D|Abyss_06_Core|top1|Abyss_04|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Abyss_06_Core|left1|Abyss_08|right1|B|@left1
+D|Abyss_06_Core|left3|Abyss_12|right1|B|@left3|@*
+D|Abyss_06_Core|right2|Abyss_16|left1|B|@right2|@*
+D|Abyss_06_Core|bot1|Abyss_15|top1|B|@bot1
+D|Abyss_08|right1|Abyss_06_Core|left1|B|@right1
+D|Abyss_09|right1|Abyss_10|left1|B|@right1|@*+b:abyssLighthouse
+D|Abyss_09|right2|Abyss_Lighthouse_room|left1|B|@right2|@*+(b:hasWalljump+b:hasDash|b:hasDoubleJump)
+D|Abyss_09|right3|Abyss_10|left2|B|@right3
+D|Abyss_09|left1|Abyss_16|right1|B|@left1|@*
+D|Abyss_10|left1|Abyss_09|right1|B|@left1|@left2+b:hasShadowDash+b:hasDash
+D|Abyss_10|left2|Abyss_09|right3|B|@left2|@left1+b:hasShadowDash+b:hasDash+(b:hasWalljump|(b:hasDoubleJump|b:hasWalljump)+b:hasShadowDash+b:hasDash)
+D|Abyss_12|right1|Abyss_06_Core|left3|B|@right1
+D|Abyss_15|top1|Abyss_06_Core|bot1|B|@top1+b:hasWalljump
+D|Abyss_16|left1|Abyss_06_Core|right2|B|@left1|@right1+(b:hasWalljump|b:hasDoubleJump|b:hasDash|b:hasSuperDash)
+D|Abyss_16|right1|Abyss_09|left1|B|@right1|@left1+(b:hasWalljump|b:hasDoubleJump|b:hasDash)
+D|Abyss_17|top1|Abyss_03|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|Abyss_18|left1|Abyss_19|right1|B|@left1|@right1+(b:hasDoubleJump|b:hasSuperDash)
+D|Abyss_18|right1|Abyss_04|left1|B|@right1|@left1+(b:hasWalljump|b:hasDoubleJump|b:hasSuperDash)
+D|Abyss_19|left1|Abyss_21|right1|B|@left1|@bot1+(b:hasWalljump|b:hasDoubleJump)+(b:killedInfectedKnight|@bot1+(b:hasWalljump|b:hasDoubleJump))
+D|Abyss_19|right1|Abyss_18|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)|@bot2+b:hasDoubleJump
+D|Abyss_19|bot1|Abyss_20|top1|B|@bot1
+D|Abyss_19|bot2|Abyss_20|top2|B|@bot2|@bot1+(b:hasWalljump|b:hasDoubleJump)|@right1
+D|Abyss_20|top1|Abyss_19|bot1|B|@top1|@top2+b:hasWalljump
+D|Abyss_20|top2|Abyss_19|bot2|B|@top2|@top1+b:hasWalljump
+D|Abyss_21|right1|Abyss_19|left1|B|@right1
+D|Abyss_22|left1|Abyss_05|right1|B|@left1
+D|Abyss_Lighthouse_room|left1|Abyss_09|right2|B|@left1
+D|Waterways_01|top1|Ruins1_05b|bot1|B|@top1+b:hasWalljump|@*+b:openedWaterwaysManhole+(b:hasWalljump|b:hasWalljump+(b:hasDash|b:hasSuperDash))
+D|Waterways_01|left1|Waterways_04|right1|B|@left1|@*
+D|Waterways_01|right1|Waterways_03|left1|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)|@top1+b:hasDash
+D|Waterways_01|bot1|Waterways_02|top1|B|@bot1|@*
+D|Waterways_02|top1|Waterways_01|bot1|B|@top1+b:hasWalljump|@*+b:hasWalljump
+D|Waterways_02|top2|Waterways_05|bot1|B|@top2+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)
+D|Waterways_02|top3|Waterways_04|bot1|B|@top3+b:hasWalljump
+D|Waterways_02|bot1|Waterways_08|top1|B|@bot1|(@top1|@top2|@top3+i:quakeLevel>0+SP|@bot1|@bot2)+(@bot1|(@top1|@top2|@top3+i:quakeLevel>0+SP|@bot1|@bot2)+i:quakeLevel>0+SP)
+D|Waterways_02|bot2|Waterways_06|top1|B|@bot2|@top1|@top2|@top3+i:quakeLevel>0+SP|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Waterways_03|left1|Waterways_01|right1|B|@left1
+D|Waterways_04|bot1|Waterways_02|top3|B|@bot1|@*+@right1+i:quakeLevel>0+SP+(@bot1|@right1+i:quakeLevel>0+SP)
+D|Waterways_04|right1|Waterways_01|left1|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Waterways_04|left1|Waterways_04b|right1|B|@left1|@*+(b:hasWalljump|b:hasWalljump+(b:hasDash|b:hasSuperDash|b:hasDoubleJump))
+D|Waterways_04|left2|Waterways_04b|right2|B|@left2|@*
+D|Waterways_04b|right1|Waterways_04|left1|B|@right1|@left1+b:hasDoubleJump|@right2+b:hasDoubleJump+b:hasWalljump
+D|Waterways_04b|right2|Waterways_04|left2|B|@right2|@left1|@right1
+D|Waterways_04b|left1|Waterways_09|right1|B|@left1|@right1|@right2+b:hasDoubleJump+b:hasWalljump
+D|Waterways_05|right1|Abyss_01|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)+(b:killedDungDefender|@bot1+(b:hasWalljump|b:hasDoubleJump))|@bot2
+D|Waterways_05|bot1|Waterways_02|top2|B|@bot1
+D|Waterways_05|bot2|Waterways_15|top1|B|@bot2|(@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)+(b:killedDungDefender|@bot1+(b:hasWalljump|b:hasDoubleJump)))+(@bot2|(@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)+(b:killedDungDefender|@bot1+(b:hasWalljump|b:hasDoubleJump)))+i:quakeLevel>0+SP)
+D|Waterways_06|right1|Abyss_01|left2|B|@right1|@top1+(b:hasAcidArmour+(b:hasDoubleJump|b:hasWalljump)|b:hasSuperDash)
+D|Waterways_06|top1|Waterways_02|bot2|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@right1+(b:hasAcidArmour|b:hasSuperDash)+(b:hasWalljump+b:hasDash|b:hasDoubleJump)
+D|Waterways_07|right1|Waterways_13|left1|B|@right1
+D|Waterways_07|right2|Waterways_13|left2|B|@right2|@*+b:hasAcidArmour
+D|Waterways_07|left1|Abyss_01|right2|B|@left1|@*+(b:hasWalljump+b:hasSuperDash|b:hasWalljump+b:hasAcidArmour+b:hasDoubleJump|b:hasWalljump+b:hasAcidArmour+b:hasSuperDash|b:hasWalljump+b:hasDash+b:hasDoubleJump|b:hasWalljump+b:hasDoubleJump+b:hasDash|b:hasWalljump+b:hasDoubleJump+b:hasSuperDash)
+D|Waterways_07|door1|Ruins_House_03|left2|B|@door1|@*+b:hasWalljump|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|Waterways_07|top1|Waterways_14|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|Waterways_08|top1|Waterways_02|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@left1+(b:hasWalljump|b:hasDoubleJump)|@left2+(b:hasWalljump|b:hasDoubleJump)
+D|Waterways_08|left1|Waterways_12|right1|B|@left1|@top1+(b:hasWalljump|b:hasDoubleJump|b:hasSuperDash)|@left2
+D|Waterways_08|left2|GG_Pipeway|right1|B|@left2|@left1+(b:hasWalljump|b:hasDoubleJump)
+D|Waterways_09|right1|Waterways_04b|left1|B|@right1|@left1
+D|Waterways_09|left1|Fungus2_23|right2|B|@left1|@right1+(@left1|@right1)+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+(b:hasDash|b:hasSuperDash))
+D|Waterways_12|right1|Waterways_08|left1|B|@right1
+D|Waterways_13|left1|Waterways_07|right1|B|@left1|@*+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)+b:hasAcidArmour
+D|Waterways_13|left2|Waterways_07|right2|B|@left2|@*+b:hasAcidArmour
+D|Waterways_14|bot1|Waterways_07|top1|B|@bot1|@bot2+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)+(b:hasAcidArmour|b:hasSuperDash)
+D|Waterways_14|bot2|Deepnest_East_02|top1|B|@bot2|@bot1+b:hasWalljump+(b:hasAcidArmour|b:hasSuperDash)
+D|Waterways_15|top1|Waterways_05|bot2|B|@top1+b:hasWalljump
+D|GG_Pipeway|right1|Waterways_08|left2|B|@right1|@left1+(b:hasWalljump|b:hasDoubleJump)
+D|GG_Pipeway|left1|GG_Waterways|right1|B|@left1|@right1+b:hasWalljump
+D|GG_Waterways|right1|GG_Pipeway|left1|B|@right1|@door1+(b:hasWalljump+(b:hasDash|b:hasDoubleJump|b:hasSuperDash)|b:hasDoubleJump+b:hasWalljump)|@*+(b:hasWalljump+b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|GG_Waterways|door1|Room_GG_Shortcut|left1|B|@door1|@*+b:hasWalljump+(b:hasDash|b:hasDoubleJump|b:hasSuperDash+b:hasWalljump)
+D|Room_GG_Shortcut|left1|GG_Waterways|door1|B|@left1|@top1
+D|Room_GG_Shortcut|top1|Ruins1_04|bot1|B|@top1+(b:hasDoubleJump|b:hasWalljump)|@*+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)
+D|Ruins1_01|left1|Fungus2_21|right1|B|@left1|@top1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_01|top1|Ruins1_17|bot1|B|@top1|@left1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_01|bot1|Ruins1_02|top1|B|@bot1|@top1|@left1
+D|Ruins1_02|top1|Ruins1_01|bot1|B|@top1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_02|bot1|Ruins1_03|top1|B|@bot1|@top1
+D|Ruins1_03|top1|Ruins1_02|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_03|left1|Ruins1_04|right1|B|@left1|@*
+D|Ruins1_03|right1|Ruins1_05c|left2|B|@right1|@*
+D|Ruins1_03|right2|Ruins1_05b|left1|B|@right2|@*
+D|Ruins1_04|right1|Ruins1_03|left1|B|@right1|@door1|@bot1+(b:hasDash|b:hasSuperDash|b:hasDoubleJump|b:hasWalljump)
+D|Ruins1_04|door1|Room_nailsmith|left1|B|@door1|(@bot1|@right1+(b:hasDash|b:hasDoubleJump|b:hasWalljump))+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_04|bot1|Room_GG_Shortcut|top1|B|@bot1
+D|Ruins1_05b|left1|Ruins1_03|right2|B|@left1|@*
+D|Ruins1_05b|top1|Ruins1_05c|bot1|B|@top1+b:hasWalljump
+D|Ruins1_05b|bot1|Waterways_01|top1|B|@bot1|@*+(b:openedWaterwaysManhole|@*+b:openedWaterwaysManhole)
+D|Ruins1_05b|right1|Ruins1_27|left1|B|@right1|@*
+D|Ruins1_05c|left2|Ruins1_03|right1|B|@left2|@*
+D|Ruins1_05c|bot1|Ruins1_05b|top1|B|@bot1|@*
+D|Ruins1_05c|top1|Ruins1_05|bot1|B|@top1+b:hasWalljump|@*+(b:hasDoubleJump+b:hasWalljump|b:hasWalljump+(b:hasDash|b:hasDoubleJump|b:hasSuperDash))|@top2+b:hasWalljump
+D|Ruins1_05c|top2|Ruins1_05|bot2|B|@top2+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_05c|top3|Ruins1_05|bot3|B|@top3+(b:hasWalljump|b:hasDoubleJump)|@top2+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_05|bot1|Ruins1_05c|top1|B|@bot1
+D|Ruins1_05|bot2|Ruins1_05c|top2|B|@bot2|@bot1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Ruins1_05|bot3|Ruins1_05c|top3|B|@bot3|@*
+D|Ruins1_05|right1|Ruins1_09|left1|B|@right1|@top1|@*+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Ruins1_05|right2|Ruins1_18|left1|B|@right2|@*
+D|Ruins1_05|top1|Ruins1_31|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)|(@*+b:hasWalljump|@right1)+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Ruins1_06|left1|Ruins1_17|right1|B|@left1|@right1
+D|Ruins1_06|right1|Ruins1_31|left1|B|@right1|@left1
+D|Ruins1_09|top1|Ruins1_23|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@left1+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_09|left1|Ruins1_05|right1|B|@left1|@top1
+D|Ruins1_17|top1|Ruins1_28|bot1|B|@top1|@right1
+D|Ruins1_17|right1|Ruins1_06|left1|B|@right1|@top1
+D|Ruins1_17|bot1|Ruins1_01|top1|B|@bot1|@top1|@right1
+D|Ruins1_18|left1|Ruins1_05|right2|B|@left1|@right1
+D|Ruins1_18|right1|Ruins2_03b|left1|B|@right1
+D|Ruins1_18|right2|Ruins2_01|left2|B|@right2
+D|Ruins1_23|top1|Ruins1_30|bot1|B|@top1+b:hasDoubleJump+b:hasWalljump+(b:hasDash|b:hasSuperDash)
+D|Ruins1_23|right1|Ruins1_25|left2|B|@right1|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_23|right2|Ruins1_25|left3|B|@right2
+D|Ruins1_23|bot1|Ruins1_09|top1|B|@bot1|@*
+D|Ruins1_23|left1|Ruins1_31|right1|B|@left1|@*
+D|Ruins1_24|left1|Ruins1_32|right1|B|@left1|@right1+(b:hasWalljump|b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)+(b:killedMageLord|@right1)
+D|Ruins1_24|right1|Ruins1_30|left1|B|@right1
+D|Ruins1_24|left2|Ruins1_32|right2|B|@left2|@right2
+D|Ruins1_24|right2|Ruins1_30|left2|B|@right2|@left2
+D|Ruins1_25|left1|Ruins1_30|right1|B|@left1|(@left2|@left3)+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_25|left2|Ruins1_23|right1|B|@left2|(@left1|@left3)+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_25|left3|Ruins1_23|right2|B|@left3|@left1+(b:hasWalljump|b:hasDoubleJump)|@left2
+D|Ruins1_27|left1|Ruins1_05b|right1|B|@left1|@right1
+D|Ruins1_27|right1|Ruins2_01_b|left1|B|@right1|@left1+(@right1|@left1+b:hasWalljump+b:hasDoubleJump)
+D|Ruins1_28|left1|Crossroads_49b|right1|B|@left1|@*
+D|Ruins1_28|right1|Ruins1_29|left1|B|@right1|@*
+D|Ruins1_28|bot1|Ruins1_17|top1|B|@bot1|@*
+D|Ruins1_29|left1|Ruins1_28|right1|B|@left1
+D|Ruins1_30|left1|Ruins1_24|right1|B|@left1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins1_30|left2|Ruins1_24|right2|B|@left2
+D|Ruins1_30|bot1|Ruins1_23|top1|B|@bot1|@*+i:quakeLevel>0+SP
+D|Ruins1_30|right1|Ruins1_25|left1|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump)|@left1
+D|Ruins1_31|bot1|Ruins1_05|top1|B|@bot1|@*|@left1
+D|Ruins1_31|left1|Ruins1_06|right1|B|@left1|@*|@bot1
+D|Ruins1_31|left2|Ruins1_31b|right1|B|@left2
+D|Ruins1_31|left3|Ruins1_31b|right2|B|@left3|@*+b:hasWhiteKey
+D|Ruins1_31|right1|Ruins1_23|left1|B|@right1|@*
+D|Ruins1_31b|right1|Ruins1_31|left2|B|@right1|@right2+(@right1|@right2)
+D|Ruins1_31b|right2|Ruins1_31|left3|B|@right2|@right1+(@right1|@right2)
+D|Ruins1_32|right1|Ruins1_24|left1|B|@right1
+D|Ruins1_32|right2|Ruins1_24|left2|B|@right2|@right1+b:hasWalljump+i:quakeLevel>0+SP
+D|Room_nailsmith|left1|Ruins1_04|door1|B|@left1
+D|Ruins2_01|top1|Ruins2_03b|bot1|B|@top1|@left2+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump+(b:hasDash|b:hasSuperDash)|b:hasWalljump+b:hasDoubleJump)
+D|Ruins2_01|bot1|Ruins2_01_b|top1|B|@bot1|@*
+D|Ruins2_01|left2|Ruins1_18|right2|B|@left2|@top1|@*+(b:hasWalljump+(b:hasDash|b:hasSuperDash)|b:hasWalljump+b:hasDoubleJump)
+D|Ruins2_01_b|top1|Ruins2_01|bot1|B|@top1|@*+b:hasDoubleJump
+D|Ruins2_01_b|left1|Ruins1_27|right1|B|@left1|@*
+D|Ruins2_01_b|right1|Ruins2_04|left1|B|@right1|@*
+D|Ruins2_03b|top1|Ruins2_03|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_03b|top2|Ruins2_03|bot2|B|@top2+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_03b|left1|Ruins1_18|right1|B|@left1|@*
+D|Ruins2_03b|bot1|Ruins2_01|top1|B|@bot1|@*
+D|Ruins2_03|top1|Ruins2_Watcher_Room|bot1|B|@top1|@bot1+b:hasWalljump+(b:killedBlackKnight|@bot1|@top1)
+D|Ruins2_03|bot1|Ruins2_03b|top1|B|@bot1|@top1+(b:killedBlackKnight|@bot1|@top1)
+D|Ruins2_03|bot2|Ruins2_03b|top2|B|@bot2
+D|Ruins2_04|left1|Ruins2_01_b|right1|B|@left1|@*
+D|Ruins2_04|left2|Abyss_01|right1|B|@left2|@*
+D|Ruins2_04|right1|Ruins2_06|left1|B|@right1|@door_Ruin_House_02|@door_Ruin_Elevator+b:hasWalljump|@*+(b:hasDash|b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_04|right2|Ruins2_06|left2|B|@right2|@*
+D|Ruins2_04|door_Ruin_House_01|Ruins_House_01|left1|B|@door_Ruin_House_01|@right1|@door_Ruin_House_02|@door_Ruin_Elevator+(b:hasWalljump|b:hasSuperDash)|@*+(b:hasDash|b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_04|door_Ruin_House_02|Ruins_House_02|left1|B|@door_Ruin_House_02|@right1|@door_Ruin_Elevator+b:hasWalljump|@*+(b:hasDash|b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_04|door_Ruin_House_03|Ruins_House_03|left1|B|@door_Ruin_House_03
+D|Ruins2_04|door_Ruin_Elevator|Ruins_Elevator|left1|B|@door_Ruin_Elevator|(@right1|@door_Ruin_House_02|@*+(b:hasDash|b:hasWalljump|b:hasDoubleJump))+b:bathHouseOpened
+D|Ruins2_05|left1|Ruins2_10b|right2|B|@left1|@top1|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_05|top1|Ruins2_09|bot1|B|@top1|(@left1|@bot1)+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_05|bot1|Ruins2_06|top1|B|@bot1|@left1|@top1
+D|Ruins2_06|left1|Ruins2_04|right1|B|@left1|@top1|@right1+(b:hasWalljump|b:hasDoubleJump)|@right2+(b:hasWalljump|b:hasDoubleJump)|@left2+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_06|left2|Ruins2_04|right2|B|@left2|@left1|@top1|@right1|@right2
+D|Ruins2_06|right1|Ruins2_08|left1|B|@right1|@left1|@top1|@right2+(b:hasWalljump|b:hasDoubleJump)|@left2+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_06|right2|Ruins2_07|left1|B|@right2|@left1|@top1|@right1|@left2
+D|Ruins2_06|top1|Ruins2_05|bot1|B|@top1|@left1|@right1+(b:hasWalljump|b:hasDoubleJump)|@right2+(b:hasWalljump|b:hasDoubleJump)|@left2+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_07|right1|Deepnest_East_03|left1|B|@right1|@left1|@top1
+D|Ruins2_07|left1|Ruins2_06|right2|B|@left1|@right1|@top1
+D|Ruins2_07|top1|Ruins2_11_b|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@left1+(b:hasWalljump|b:hasDoubleJump)|@right1+(b:hasWalljump|b:hasDoubleJump)
+D|Ruins2_08|left1|Ruins2_06|right1|B|@left1
+D|Ruins2_09|bot1|Ruins2_05|top1|B|@bot1
+D|Ruins2_10|right1|RestingGrounds_10|left1|B|@right1
+D|Ruins2_10|left1|RestingGrounds_06|right1|B|1
+D|Ruins2_10b|right1|Deepnest_East_09|left1|B|@right1|b:hasWalljump+b:hasDoubleJump|b:hasWalljump|@left1+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)
+D|Ruins2_10b|right2|Ruins2_05|left1|B|1
+D|Ruins2_10b|left1|Ruins_Bathhouse|right1|B|@left1
+D|Ruins2_11_b|right1|Deepnest_East_07|left2|B|@right1|@left1
+D|Ruins2_11_b|left1|Ruins2_11|right1|B|@left1|@right1+b:hasLoveKey
+D|Ruins2_11_b|bot1|Ruins2_07|top1|B|@bot1|@right1|@left1
+D|Ruins2_11|right1|Ruins2_11_b|left1|B|@right1
+D|Ruins2_Watcher_Room|bot1|Ruins2_03|top1|B|@bot1
+D|Ruins_House_01|left1|Ruins2_04|door_Ruin_House_01|B|@left1
+D|Ruins_House_02|left1|Ruins2_04|door_Ruin_House_02|B|@left1
+D|Ruins_House_03|left1|Ruins2_04|door_Ruin_House_03|B|@left1|@left2+b:hasWalljump
+D|Ruins_House_03|left2|Waterways_07|door1|B|@left2|@left1
+D|Ruins_Elevator|left1|Ruins2_04|door_Ruin_Elevator|B|@left1|@left2
+D|Ruins_Elevator|left2|Ruins_Bathhouse|door1|B|@left2|@left1
+D|Ruins_Bathhouse|door1|Ruins_Elevator|left2|B|@door1|@right1
+D|Ruins_Bathhouse|right1|Ruins2_10b|left1|B|@right1|@door1
+D|RestingGrounds_02|right1|RestingGrounds_04|left1|B|@right1|@*
+D|RestingGrounds_02|left1|Crossroads_46b|right1|B|@left1|@*
+D|RestingGrounds_02|bot1|RestingGrounds_06|top1|B|@bot1|@*+b:openedRestingGrounds02
+D|RestingGrounds_02|top1|||O|0
+D|RestingGrounds_04|left1|RestingGrounds_02|right1|B|@left1|@right1
+D|RestingGrounds_04|right1|RestingGrounds_05|left1|B|@right1|@left1
+D|RestingGrounds_05|left1|RestingGrounds_04|right1|B|@left1|@*
+D|RestingGrounds_05|left2|RestingGrounds_07|right1|B|@left2|@*
+D|RestingGrounds_05|left3|RestingGrounds_17|right1|B|@left3|@*
+D|RestingGrounds_05|right1|RestingGrounds_08|left1|B|@right1|@*+b:gladeDoorOpened
+D|RestingGrounds_05|right2|RestingGrounds_09|left1|B|@right2|@*
+D|RestingGrounds_05|bot1|RestingGrounds_10|top1|B|@bot1|@*+i:quakeLevel>0+SP
+D|RestingGrounds_06|left1|Crossroads_50|right1|B|@left1|@right1|@top1
+D|RestingGrounds_06|right1|Ruins2_10|left1|B|@right1|@left1|@top1
+D|RestingGrounds_06|top1|RestingGrounds_02|bot1|B|@top1|(@left1|@right1)+(b:hasWalljump|b:hasDoubleJump|b:hasDash)
+D|RestingGrounds_07|right1|RestingGrounds_05|left2|B|@right1
+D|RestingGrounds_08|left1|RestingGrounds_05|right1|B|@left1
+D|RestingGrounds_09|left1|RestingGrounds_05|right2|B|@left1
+D|RestingGrounds_10|left1|Ruins2_10|right1|B|@left1|@*
+D|RestingGrounds_10|top1|RestingGrounds_05|bot1|B|@top1+b:hasWalljump|@*+@top1+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)
+D|RestingGrounds_10|top2|RestingGrounds_12|bot1|B|@top2+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)|@*+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|RestingGrounds_12|bot1|RestingGrounds_10|top2|B|@bot1|@door_Mansion
+D|RestingGrounds_12|door_Mansion|Room_Mansion|left1|B|@door_Mansion|@bot1
+D|RestingGrounds_17|right1|RestingGrounds_05|left3|B|@right1
+D|Room_Mansion|left1|RestingGrounds_12|door_Mansion|B|@left1
+D|Mines_01|bot1|Mines_02|top1|B|@bot1|@left1+i:quakeLevel>0+SP
+D|Mines_01|left1|Crossroads_45|right1|B|@left1|@bot1+@left1+i:quakeLevel>0+SP+(b:hasWalljump+b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|Mines_02|top1|Mines_01|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_02|top2|Mines_03|bot1|B|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_02|left1|Mines_33|right1|B|@left1|@*
+D|Mines_02|right1|Mines_29|left1|B|@right1|@*
+D|Mines_03|right1|Mines_17|left1|B|@right1|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_03|bot1|Mines_02|top2|B|@bot1|@*
+D|Mines_03|top1|Mines_05|bot1|B|@top1|@right1+b:hasWalljump|@*+b:hasWalljump
+D|Mines_04|right1|Mines_07|left1|B|@right1|@*
+D|Mines_04|top1|Mines_37|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_04|left1|Mines_17|right1|B|@left1|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_04|left2|Mines_29|right1|B|@left2|@*
+D|Mines_04|left3|Mines_29|right2|B|@left3|@*
+D|Mines_05|right1|Mines_19|left1|B|@right1|@left1|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_05|top1|Mines_11|bot1|B|@top1|@left1|@right1+b:hasWalljump|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_05|bot1|Mines_03|top1|B|@bot1|@*
+D|Mines_05|left1|Mines_30|right1|B|@left1|@right1+b:hasWalljump|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_05|left2|Mines_06|right1|B|@left2|@*
+D|Mines_06|right1|Mines_05|left2|B|@right1|@left1
+D|Mines_06|left1|Mines_36|right1|B|@left1|@right1+b:hasSuperDash+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_07|right1|Mines_28|left1|B|@right1|@left1+b:hasLantern
+D|Mines_07|left1|Mines_04|right1|B|@left1|@right1+b:hasLantern
+D|Mines_10|right1|Mines_30|left1|B|@right1|@bot1+b:hasWalljump+b:hasSuperDash+(b:hasWalljump|b:hasDash+b:hasDoubleJump)
+D|Mines_10|left1|Town|right1|B|@left1|@bot1+(b:hasSuperDash|b:hasDoubleJump|b:hasDash)
+D|Mines_10|bot1|Mines_16|top1|B|@bot1|@left1+(b:hasSuperDash|b:hasDoubleJump+b:hasDash|b:hasDoubleJump+b:hasWalljump|b:hasWalljump+b:hasDash)|@right1+b:hasSuperDash+b:hasWalljump+(b:hasSuperDash|b:hasDoubleJump+b:hasDash)+(b:hasSuperDash+b:hasWalljump|b:hasDoubleJump+b:hasDash)
+D|Mines_11|right1|Mines_18|left1|B|@right1|@*
+D|Mines_11|top1|Mines_13|bot1|B|@top1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Mines_11|bot1|Mines_05|top1|B|@bot1|@*
+D|Mines_13|right1|Mines_20|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)|@top1
+D|Mines_13|top1|||O|0
+D|Mines_13|bot1|Mines_11|top1|B|@bot1|@top1|@right1
+D|Mines_16|top1|Mines_10|bot1|B|@top1
+D|Mines_17|right1|Mines_04|left1|B|@right1|@left1
+D|Mines_17|left1|Mines_03|right1|B|@left1|@right1
+D|Mines_18|top1|Mines_32|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@*+b:hasWalljump+b:hasDoubleJump
+D|Mines_18|left1|Mines_11|right1|B|@left1|@*
+D|Mines_18|right1|Mines_20|left2|B|@right1|@*
+D|Mines_19|left1|Mines_05|right1|B|@left1|@right1
+D|Mines_19|right1|Mines_20|left3|B|@right1|@left1
+D|Mines_20|left1|Mines_13|right1|B|@left1|@*
+D|Mines_20|left2|Mines_18|right1|B|@left2|@*
+D|Mines_20|left3|Mines_19|right1|B|@left3|@*|@bot1|@left2|@right2
+D|Mines_20|bot1|Mines_37|top1|B|@bot1|@*|@left3|@left2|@right2
+D|Mines_20|right1|Mines_23|left1|B|@right1|@*+b:hasDoubleJump
+D|Mines_20|right2|Mines_31|left1|B|@right2|@*
+D|Mines_23|left1|Mines_20|right1|B|@left1|@right1+(b:hasDash|b:hasDoubleJump|b:hasSuperDash|b:hasWalljump)|@top1|@right2+(b:hasDash|b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|Mines_23|right1|Mines_25|left1|B|@right1|@top1+(b:hasDash|b:hasDoubleJump|b:hasSuperDash+b:hasWalljump)|@left1+(b:hasDoubleJump|b:hasDash+b:hasWalljump|b:hasSuperDash+b:hasWalljump)|@right2+(b:hasDoubleJump|b:hasWalljump+b:hasSuperDash|b:hasWalljump+b:hasDash)
+D|Mines_23|right2|Mines_24|left1|B|@right2|@right1|@top1+(b:hasDash|b:hasSuperDash+b:hasWalljump|b:hasDoubleJump)|@left1+(b:hasDash|b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|Mines_23|top1|||O|0
+D|Mines_24|left1|Mines_23|right2|B|@left1
+D|Mines_25|left1|Mines_23|right1|B|@left1|@top1
+D|Mines_25|top1|Mines_34|bot1|B|@top1+b:hasDoubleJump+b:hasWalljump|@left1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)+b:hasDoubleJump
+D|Mines_28|left1|Mines_07|right1|B|@left1|@door1+(b:hasSuperDash|b:hasDoubleJump+b:hasDash)
+D|Mines_28|bot1|RestingGrounds_02|top1|I|@bot1|@left1|@door1
+D|Mines_28|door1|Mines_35|left1|B|@door1|@left1+(b:hasSuperDash|b:hasDoubleJump+b:hasDash)
+D|Mines_29|left1|Mines_02|right1|B|@left1|@right1|@right2
+D|Mines_29|right1|Mines_04|left2|B|@right1|@left1|@right2
+D|Mines_29|right2|Mines_04|left3|B|@right2|@left1|@right1
+D|Mines_30|left1|Mines_10|right1|B|@left1|@right1+b:hasSuperDash
+D|Mines_30|right1|Mines_05|left1|B|@right1|@left1+b:hasSuperDash
+D|Mines_31|left1|Mines_20|right2|B|@left1
+D|Mines_32|bot1|Mines_18|top1|B|@bot1
+D|Mines_33|right1|Mines_02|left1|B|@right1|@left1+b:hasLantern
+D|Mines_33|left1|Crossroads_03|right2|B|@left1|@right1+b:hasLantern
+D|Mines_34|bot1|Mines_25|top1|B|@bot1
+D|Mines_34|bot2|Mines_23|top1|I|@bot2|@bot1+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)+(b:hasDoubleJump|b:hasSuperDash|b:hasDash)
+D|Mines_34|left1|Mines_13|top1|I|@left1|@bot1+(b:hasWalljump|b:hasWalljump+b:hasDoubleJump)+(b:hasDoubleJump|b:hasSuperDash|b:hasDash)+(b:hasSuperDash|b:hasDoubleJump+b:hasDash)
+D|Mines_35|left1|Mines_28|door1|B|@left1
+D|Mines_36|right1|Mines_06|left1|B|@right1
+D|Mines_37|bot1|Mines_04|top1|B|@bot1|@top1+b:hasDash
+D|Mines_37|top1|Mines_20|bot1|B|@top1|@bot1+b:hasWalljump
+D|Fungus3_04|left1|Fungus3_21|right1|B|@left1|@left2
+D|Fungus3_04|left2|Fungus3_13|right1|B|@left2|@left1
+D|Fungus3_04|right1|Fungus3_34|left1|B|@right1|@*
+D|Fungus3_04|right2|Fungus3_05|left1|B|@right2|@*
+D|Fungus3_05|left1|Fungus3_04|right2|B|@left1|@right1
+D|Fungus3_05|right1|Fungus1_24|left1|B|@right1|@left1+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_05|right2|Fungus3_11|left1|B|@right2|(@left1|@right1)+(b:hasDoubleJump|(b:hasDash|b:hasWalljump+b:hasSuperDash)+(b:hasDash|b:hasSuperDash))
+D|Fungus3_08|left1|Deepnest_43|right1|B|@left1|@right1|@top1
+D|Fungus3_08|right1|Fungus3_11|left2|B|@right1|@left1|@top1
+D|Fungus3_08|top1|Fungus3_10|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)|(@right1|@left1)+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|Fungus3_10|top1|Fungus3_13|bot1|B|@top1|@bot1+(b:hasDash|b:hasDoubleJump)+(@bot1|@top1+(b:hasDash|b:hasDoubleJump))
+D|Fungus3_10|bot1|Fungus3_08|top1|B|@bot1|@top1+(b:hasDash|b:hasDoubleJump)+(@bot1|@top1+(b:hasDash|b:hasDoubleJump))
+D|Fungus3_11|left1|Fungus3_05|right2|B|@left1|@*
+D|Fungus3_11|left2|Fungus3_08|right1|B|@left2|@*
+D|Fungus3_11|right1|Fungus3_39|left1|B|@right1|@*
+D|Fungus3_13|left1|Fungus1_23|right1|B|@left1|@right1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_13|left2|Fungus3_40|right1|B|@left2|@*+b:openedGardensStagStation
+D|Fungus3_13|left3|Fungus3_49|right1|B|@left3|@right1|@left1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_13|bot1|Fungus3_10|top1|B|@bot1|@*
+D|Fungus3_13|right1|Fungus3_04|left2|B|@right1|@left1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_21|right1|Fungus3_04|left1|B|@right1|@top1+b:hasDash
+D|Fungus3_21|top1|Fungus3_22|bot1|B|@top1|@right1+b:hasDash+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_22|right1|Fungus1_13|left1|B|@right1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_22|left1|Fungus3_23|right1|B|@left1|@*
+D|Fungus3_22|bot1|Fungus3_21|top1|B|@bot1|@*
+D|Fungus3_23|right1|Fungus3_22|left1|B|@right1|@left1+b:hasShadowDash+b:hasDash+(b:killedTraitorLord|@left1+b:hasShadowDash|@right1+b:hasShadowDash+b:hasDash+(b:hasWalljump|b:hasDoubleJump))
+D|Fungus3_23|left1|Fungus3_48|right1|B|@left1|@right1+b:hasShadowDash+b:hasDash+(b:hasWalljump|b:hasDoubleJump)+(b:killedTraitorLord|@left1+b:hasShadowDash|@right1+b:hasShadowDash+b:hasDash+(b:hasWalljump|b:hasDoubleJump))
+D|Fungus3_34|right1|Fungus3_03|left1|B|@right1|@*
+D|Fungus3_34|left1|Fungus3_04|right1|B|@left1|@*+(b:hasDash|b:hasDoubleJump|b:hasWalljump+b:hasSuperDash)
+D|Fungus3_34|top1|Fungus3_44|bot1|B|@top1+(b:hasDoubleJump|b:hasWalljump)|@*+(b:hasDoubleJump|b:hasWalljump)
+D|Fungus3_39|right1|Deepnest_01|left1|B|@right1|@left1
+D|Fungus3_39|left1|Fungus3_11|right1|B|@left1
+D|Fungus3_40|right1|Fungus3_13|left2|B|@right1|@top1+(b:hasDash|b:hasDoubleJump|b:hasWalljump|b:hasWalljump+b:hasSuperDash)
+D|Fungus3_40|top1|Fungus3_48|bot1|B|@top1|(@right1|@top1+(b:hasDash|b:hasDoubleJump|b:hasWalljump|b:hasWalljump+b:hasSuperDash))+(b:hasWalljump|b:hasWalljump+b:hasSuperDash|b:hasDoubleJump|b:hasDash)
+D|Fungus3_48|right1|Fungus3_23|left1|B|@right1|@door1
+D|Fungus3_48|right2|Fungus1_23|left1|B|@right2|@bot1+(b:hasWalljump|b:hasDoubleJump)
+D|Fungus3_48|door1|Room_Queen|left1|B|@door1|@right1
+D|Fungus3_48|bot1|Fungus3_40|top1|B|@bot1|@right2
+D|Fungus3_49|right1|Fungus3_13|left3|B|@right1
+D|Fungus3_50|right1|Deepnest_43|left1|B|@right1
+D|Room_Queen|left1|Fungus3_48|door1|B|@left1
+D|Cliffs_01|right1|Cliffs_02|left1|B|@right1|@*+(b:hasWalljump|b:hasWalljump+b:hasDash|b:hasDoubleJump)
+D|Cliffs_01|right2|Cliffs_04|left1|B|@right2|@right1|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Cliffs_01|right3|Fungus1_28|left1|B|@right3|@*
+D|Cliffs_01|right4|Cliffs_06|left1|B|@right4|@right1|@right2|@*+(b:hasWalljump|b:hasDoubleJump)
+D|Cliffs_02|right1|Town|top1|I|@right1|@*+(b:hasSuperDash|b:hasDoubleJump+b:hasDash)
+D|Cliffs_02|bot1|Tutorial_01|top2|B|@bot1
+D|Cliffs_02|bot2|Tutorial_01|top1|I|@bot2|@*|@bot1+b:hasWalljump
+D|Cliffs_02|door1|Room_nailmaster|left1|B|@door1|@*|@left1
+D|Cliffs_02|left1|Cliffs_01|right1|B|@left1|@*|@door1
+D|Cliffs_02|left2|Cliffs_03|right1|B|@left2
+D|Cliffs_03|right1|Cliffs_02|left2|B|@right1
+D|Cliffs_04|right1|Cliffs_05|left1|B|@right1|@left1+b:hasLantern
+D|Cliffs_04|left1|Cliffs_01|right2|B|@left1|@right1+b:hasLantern+(b:hasWalljump|b:hasDoubleJump|@right1+b:hasLantern+i:quakeLevel>0+SP)
+D|Cliffs_05|left1|Cliffs_04|right1|B|@left1
+D|Cliffs_06|left1|Cliffs_01|right4|B|@left1
+D|Room_nailmaster|left1|Cliffs_02|door1|B|@left1
+D|White_Palace_01|left1|White_Palace_11|door2|B|@left1|@*
+D|White_Palace_01|right1|White_Palace_02|left1|B|@right1|@*+(b:hasDash|b:hasWalljump+b:hasSuperDash|b:hasDoubleJump)
+D|White_Palace_01|top1|White_Palace_03_hub|bot1|B|@top1
+D|White_Palace_02|left1|White_Palace_01|right1|B|@left1
+D|White_Palace_03_hub|left1|White_Palace_14|right1|B|@left1
+D|White_Palace_03_hub|left2|White_Palace_04|right2|B|@left2|@*
+D|White_Palace_03_hub|right1|White_Palace_15|left1|B|@right1|@*+(b:hasWalljump+(b:hasDash|b:hasWalljump)|b:hasDoubleJump)
+D|White_Palace_03_hub|top1|White_Palace_06|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)
+D|White_Palace_03_hub|bot1|White_Palace_01|top1|B|@bot1|@*
+D|White_Palace_04|top1|White_Palace_14|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@right2+b:hasDash+b:hasDoubleJump+b:hasWalljump
+D|White_Palace_04|right2|White_Palace_03_hub|left2|B|@right2|@top1+b:hasDoubleJump+(b:hasDash|b:hasSuperDash)
+D|White_Palace_05|left1|White_Palace_15|right1|B|@left1|@right1+(b:hasDash|b:hasDoubleJump)+(b:hasWalljump+b:hasDoubleJump|b:hasWalljump)
+D|White_Palace_05|left2|White_Palace_15|right2|B|@left2|@right2
+D|White_Palace_05|right1|White_Palace_16|left1|B|@right1|@left1+(b:hasDash|b:hasDoubleJump)
+D|White_Palace_05|right2|White_Palace_16|left2|B|@right2|@left2
+D|White_Palace_06|left1|White_Palace_18|right1|B|@left1|@top1|@bot1
+D|White_Palace_06|top1|White_Palace_07|bot1|B|@top1|(@left1|@bot1)+b:hasWalljump+(b:hasDoubleJump|b:hasWalljump)
+D|White_Palace_06|bot1|White_Palace_03_hub|top1|B|@bot1|@left1|@top1
+D|White_Palace_07|top1|White_Palace_12|bot1|B|@top1|@bot1+(b:hasWalljump|b:hasWalljump+b:hasDash)+b:hasDoubleJump
+D|White_Palace_07|bot1|White_Palace_06|top1|B|@bot1|@top1
+D|White_Palace_08|left1|White_Palace_13|right1|B|@left1|@right1
+D|White_Palace_08|right1|White_Palace_13|left3|B|@right1|@left1+b:hasWalljump+b:hasDoubleJump
+D|White_Palace_09|right1|White_Palace_13|left1|B|@right1
+D|White_Palace_11|door2|White_Palace_01|left1|B|@door2
+D|White_Palace_12|right1|White_Palace_13|left2|B|@right1|@bot1+(b:hasDash|b:hasSuperDash+b:hasWalljump|b:hasDoubleJump)+b:hasWalljump+b:hasSuperDash
+D|White_Palace_12|bot1|White_Palace_07|top1|B|@bot1
+D|White_Palace_13|right1|White_Palace_08|left1|B|@right1|(@*|@left1)+b:hasSuperDash+(b:hasDoubleJump|b:hasDash+b:hasWalljump)
+D|White_Palace_13|left1|White_Palace_09|right1|B|@left1|@*+b:hasSuperDash+b:hasWalljump
+D|White_Palace_13|left2|White_Palace_12|right1|B|@left2|@*+(b:hasWalljump+b:hasDoubleJump+(b:hasDash|b:hasSuperDash)|b:hasWalljump+b:hasDash+b:hasSuperDash)
+D|White_Palace_13|left3|White_Palace_08|right1|B|@left3|@*+b:hasDoubleJump
+D|White_Palace_14|bot1|White_Palace_04|top1|B|@bot1|@right1+(b:hasDash|b:hasSuperDash|b:hasDoubleJump)+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)+b:hasDash+(b:hasDash|b:hasSuperDash)
+D|White_Palace_14|right1|White_Palace_03_hub|left1|B|@right1|@bot1+(b:hasWalljump|b:hasDoubleJump)+(b:hasDash|b:hasSuperDash)+(b:hasDash|b:hasWalljump+b:hasSuperDash)+(b:hasDoubleJump|b:hasWalljump+b:hasSuperDash|b:hasWalljump+b:hasDash)
+D|White_Palace_15|left1|White_Palace_03_hub|right1|B|@left1|@right1|@right2+(b:hasWalljump|b:hasDoubleJump+b:hasWalljump)
+D|White_Palace_15|right1|White_Palace_05|left1|B|@right1
+D|White_Palace_15|right2|White_Palace_05|left2|B|@right2|@right1|@left1+b:hasWalljump
+D|White_Palace_16|left1|White_Palace_05|right1|B|@left1|@left2+(b:hasWalljump|b:hasDoubleJump)
+D|White_Palace_16|left2|White_Palace_05|right2|B|@left2|@left1
+D|White_Palace_17|right1|White_Palace_19|left1|B|@right1|@bot1+b:hasDash+b:hasWalljump+b:hasDoubleJump
+D|White_Palace_17|bot1|White_Palace_18|top1|B|@bot1
+D|White_Palace_18|top1|White_Palace_17|bot1|B|@top1+(b:hasWalljump|b:hasDoubleJump)|@right1+b:hasDash+b:hasWalljump+b:hasDoubleJump+b:hasSuperDash
+D|White_Palace_18|right1|White_Palace_06|left1|B|@right1|@top1+b:hasDash+b:hasWalljump+b:hasDoubleJump+b:hasSuperDash
+D|White_Palace_19|top1|White_Palace_20|bot1|B|@top1|@left1+b:hasDash+b:hasWalljump+b:hasSuperDash+b:hasDoubleJump
+D|White_Palace_19|left1|White_Palace_17|right1|B|@left1|@top1+b:hasDash+b:hasWalljump+b:hasDoubleJump
+D|White_Palace_20|bot1|White_Palace_19|top1|B|@bot1
+R|Abyss_01=WATERWAYS=Royal Waterways
+R|Abyss_02=WATERWAYS=Royal Waterways
+R|Abyss_03=ABYSS=Ancient Basin
+R|Abyss_03_b=DEEPNEST=Deepnest
+R|Abyss_03_c=OUTSKIRTS=Kingdom's Edge
+R|Abyss_04=ABYSS=Ancient Basin
+R|Abyss_05=ABYSS=Ancient Basin
+R|Abyss_06_Core=ABYSS=Ancient Basin
+R|Abyss_08=ABYSS=Ancient Basin
+R|Abyss_09=ABYSS=Ancient Basin
+R|Abyss_10=ABYSS=Ancient Basin
+R|Abyss_12=ABYSS=Ancient Basin
+R|Abyss_15=ABYSS=Ancient Basin
+R|Abyss_16=ABYSS=Ancient Basin
+R|Abyss_17=ABYSS=Ancient Basin
+R|Abyss_18=ABYSS=Ancient Basin
+R|Abyss_19=ABYSS=Ancient Basin
+R|Abyss_20=ABYSS=Ancient Basin
+R|Abyss_21=ABYSS=Ancient Basin
+R|Abyss_22=ABYSS=Ancient Basin
+R|Abyss_Lighthouse_room=ABYSS=Ancient Basin
+R|Cliffs_01=CLIFFS=Howling Cliffs
+R|Cliffs_02=CLIFFS=Howling Cliffs
+R|Cliffs_03=CLIFFS=Howling Cliffs
+R|Cliffs_04=CLIFFS=Howling Cliffs
+R|Cliffs_05=CLIFFS=Howling Cliffs
+R|Cliffs_06=CLIFFS=Howling Cliffs
+R|Crossroads_01=CROSSROADS=Forgotten Crossroads
+R|Crossroads_02=CROSSROADS=Forgotten Crossroads
+R|Crossroads_03=CROSSROADS=Forgotten Crossroads
+R|Crossroads_04=CROSSROADS=Forgotten Crossroads
+R|Crossroads_05=CROSSROADS=Forgotten Crossroads
+R|Crossroads_06=CROSSROADS=Forgotten Crossroads
+R|Crossroads_07=CROSSROADS=Forgotten Crossroads
+R|Crossroads_08=CROSSROADS=Forgotten Crossroads
+R|Crossroads_09=CROSSROADS=Forgotten Crossroads
+R|Crossroads_10=CROSSROADS=Forgotten Crossroads
+R|Crossroads_11_alt=CROSSROADS=Forgotten Crossroads
+R|Crossroads_12=CROSSROADS=Forgotten Crossroads
+R|Crossroads_13=CROSSROADS=Forgotten Crossroads
+R|Crossroads_14=CROSSROADS=Forgotten Crossroads
+R|Crossroads_15=CROSSROADS=Forgotten Crossroads
+R|Crossroads_16=CROSSROADS=Forgotten Crossroads
+R|Crossroads_18=CROSSROADS=Forgotten Crossroads
+R|Crossroads_19=CROSSROADS=Forgotten Crossroads
+R|Crossroads_21=CROSSROADS=Forgotten Crossroads
+R|Crossroads_22=CROSSROADS=Forgotten Crossroads
+R|Crossroads_25=CROSSROADS=Forgotten Crossroads
+R|Crossroads_27=CROSSROADS=Forgotten Crossroads
+R|Crossroads_30=CROSSROADS=Forgotten Crossroads
+R|Crossroads_31=CROSSROADS=Forgotten Crossroads
+R|Crossroads_33=CROSSROADS=Forgotten Crossroads
+R|Crossroads_35=CROSSROADS=Forgotten Crossroads
+R|Crossroads_36=CROSSROADS=Forgotten Crossroads
+R|Crossroads_37=CROSSROADS=Forgotten Crossroads
+R|Crossroads_38=CROSSROADS=Forgotten Crossroads
+R|Crossroads_39=CROSSROADS=Forgotten Crossroads
+R|Crossroads_40=CROSSROADS=Forgotten Crossroads
+R|Crossroads_42=CROSSROADS=Forgotten Crossroads
+R|Crossroads_43=CROSSROADS=Forgotten Crossroads
+R|Crossroads_45=CROSSROADS=Forgotten Crossroads
+R|Crossroads_46=CROSSROADS=Forgotten Crossroads
+R|Crossroads_46b=RESTING_GROUNDS=Resting Grounds
+R|Crossroads_47=CROSSROADS=Forgotten Crossroads
+R|Crossroads_48=CROSSROADS=Forgotten Crossroads
+R|Crossroads_49=CROSSROADS=Forgotten Crossroads
+R|Crossroads_49b=CITY=City of Tears
+R|Crossroads_50=RESTING_GROUNDS=Resting Grounds
+R|Crossroads_52=CROSSROADS=Forgotten Crossroads
+R|Crossroads_ShamanTemple=CROSSROADS=Forgotten Crossroads
+R|Deepnest_01=WASTES=Fungal Wastes
+R|Deepnest_01b=DEEPNEST=Deepnest
+R|Deepnest_02=DEEPNEST=Deepnest
+R|Deepnest_03=DEEPNEST=Deepnest
+R|Deepnest_09=DEEPNEST=Deepnest
+R|Deepnest_10=DEEPNEST=Deepnest
+R|Deepnest_14=DEEPNEST=Deepnest
+R|Deepnest_16=DEEPNEST=Deepnest
+R|Deepnest_17=DEEPNEST=Deepnest
+R|Deepnest_26=DEEPNEST=Deepnest
+R|Deepnest_26b=DEEPNEST=Deepnest
+R|Deepnest_30=DEEPNEST=Deepnest
+R|Deepnest_31=DEEPNEST=Deepnest
+R|Deepnest_32=DEEPNEST=Deepnest
+R|Deepnest_33=DEEPNEST=Deepnest
+R|Deepnest_34=DEEPNEST=Deepnest
+R|Deepnest_35=DEEPNEST=Deepnest
+R|Deepnest_36=DEEPNEST=Deepnest
+R|Deepnest_37=DEEPNEST=Deepnest
+R|Deepnest_38=DEEPNEST=Deepnest
+R|Deepnest_39=DEEPNEST=Deepnest
+R|Deepnest_40=DEEPNEST=Deepnest
+R|Deepnest_41=DEEPNEST=Deepnest
+R|Deepnest_42=DEEPNEST=Deepnest
+R|Deepnest_43=ROYAL_GARDENS=Queen's Gardens
+R|Deepnest_44=DEEPNEST=Deepnest
+R|Deepnest_45_v02=DEEPNEST=Deepnest
+R|Deepnest_East_01=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_02=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_03=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_04=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_06=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_07=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_08=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_09=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_10=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_11=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_12=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_13=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_14=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_14b=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_15=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_16=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_17=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_18=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_East_Hornet=OUTSKIRTS=Kingdom's Edge
+R|Deepnest_Spider_Town=DEEPNEST=Deepnest
+R|Fungus1_01=GREEN_PATH=Greenpath
+R|Fungus1_01b=GREEN_PATH=Greenpath
+R|Fungus1_02=GREEN_PATH=Greenpath
+R|Fungus1_03=GREEN_PATH=Greenpath
+R|Fungus1_04=GREEN_PATH=Greenpath
+R|Fungus1_05=GREEN_PATH=Greenpath
+R|Fungus1_06=GREEN_PATH=Greenpath
+R|Fungus1_07=GREEN_PATH=Greenpath
+R|Fungus1_08=GREEN_PATH=Greenpath
+R|Fungus1_09=GREEN_PATH=Greenpath
+R|Fungus1_10=GREEN_PATH=Greenpath
+R|Fungus1_11=GREEN_PATH=Greenpath
+R|Fungus1_12=GREEN_PATH=Greenpath
+R|Fungus1_13=GREEN_PATH=Greenpath
+R|Fungus1_14=GREEN_PATH=Greenpath
+R|Fungus1_15=GREEN_PATH=Greenpath
+R|Fungus1_16_alt=GREEN_PATH=Greenpath
+R|Fungus1_17=GREEN_PATH=Greenpath
+R|Fungus1_19=GREEN_PATH=Greenpath
+R|Fungus1_20_v02=GREEN_PATH=Greenpath
+R|Fungus1_21=GREEN_PATH=Greenpath
+R|Fungus1_22=GREEN_PATH=Greenpath
+R|Fungus1_23=ROYAL_GARDENS=Queen's Gardens
+R|Fungus1_24=ROYAL_GARDENS=Queen's Gardens
+R|Fungus1_25=GREEN_PATH=Greenpath
+R|Fungus1_26=GREEN_PATH=Greenpath
+R|Fungus1_28=CLIFFS=Howling Cliffs
+R|Fungus1_29=GREEN_PATH=Greenpath
+R|Fungus1_30=GREEN_PATH=Greenpath
+R|Fungus1_31=GREEN_PATH=Greenpath
+R|Fungus1_32=GREEN_PATH=Greenpath
+R|Fungus1_34=GREEN_PATH=Greenpath
+R|Fungus1_35=GREEN_PATH=Greenpath
+R|Fungus1_36=GREEN_PATH=Greenpath
+R|Fungus1_37=GREEN_PATH=Greenpath
+R|Fungus1_Slug=GREEN_PATH=Greenpath
+R|Fungus2_01=WASTES=Fungal Wastes
+R|Fungus2_02=WASTES=Fungal Wastes
+R|Fungus2_03=WASTES=Fungal Wastes
+R|Fungus2_04=WASTES=Fungal Wastes
+R|Fungus2_05=WASTES=Fungal Wastes
+R|Fungus2_06=WASTES=Fungal Wastes
+R|Fungus2_07=WASTES=Fungal Wastes
+R|Fungus2_08=WASTES=Fungal Wastes
+R|Fungus2_09=WASTES=Fungal Wastes
+R|Fungus2_10=WASTES=Fungal Wastes
+R|Fungus2_11=WASTES=Fungal Wastes
+R|Fungus2_12=WASTES=Fungal Wastes
+R|Fungus2_13=WASTES=Fungal Wastes
+R|Fungus2_14=WASTES=Fungal Wastes
+R|Fungus2_15=WASTES=Fungal Wastes
+R|Fungus2_17=WASTES=Fungal Wastes
+R|Fungus2_18=WASTES=Fungal Wastes
+R|Fungus2_19=WASTES=Fungal Wastes
+R|Fungus2_20=WASTES=Fungal Wastes
+R|Fungus2_21=WASTES=Fungal Wastes
+R|Fungus2_23=WASTES=Fungal Wastes
+R|Fungus2_25=DEEPNEST=Deepnest
+R|Fungus2_26=WASTES=Fungal Wastes
+R|Fungus2_28=WASTES=Fungal Wastes
+R|Fungus2_29=WASTES=Fungal Wastes
+R|Fungus2_30=WASTES=Fungal Wastes
+R|Fungus2_31=WASTES=Fungal Wastes
+R|Fungus2_32=WASTES=Fungal Wastes
+R|Fungus2_33=WASTES=Fungal Wastes
+R|Fungus2_34=WASTES=Fungal Wastes
+R|Fungus3_01=FOG_CANYON=Fog Canyon
+R|Fungus3_02=FOG_CANYON=Fog Canyon
+R|Fungus3_03=FOG_CANYON=Fog Canyon
+R|Fungus3_04=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_05=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_08=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_10=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_11=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_13=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_21=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_22=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_23=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_24=FOG_CANYON=Fog Canyon
+R|Fungus3_25=FOG_CANYON=Fog Canyon
+R|Fungus3_25b=FOG_CANYON=Fog Canyon
+R|Fungus3_26=FOG_CANYON=Fog Canyon
+R|Fungus3_27=FOG_CANYON=Fog Canyon
+R|Fungus3_28=FOG_CANYON=Fog Canyon
+R|Fungus3_30=FOG_CANYON=Fog Canyon
+R|Fungus3_34=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_35=FOG_CANYON=Fog Canyon
+R|Fungus3_39=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_40=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_44=FOG_CANYON=Fog Canyon
+R|Fungus3_47=FOG_CANYON=Fog Canyon
+R|Fungus3_48=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_49=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_50=ROYAL_GARDENS=Queen's Gardens
+R|Fungus3_archive=FOG_CANYON=Fog Canyon
+R|Fungus3_archive_02=FOG_CANYON=Fog Canyon
+R|GG_Lurker=OUTSKIRTS=Kingdom's Edge
+R|GG_Pipeway=WATERWAYS=Royal Waterways
+R|GG_Waterways=WATERWAYS=Royal Waterways
+R|Grimm_Divine=TOWN=Dirtmouth
+R|Grimm_Main_Tent=TOWN=Dirtmouth
+R|Hive_01=OUTSKIRTS=Kingdom's Edge
+R|Hive_02=OUTSKIRTS=Kingdom's Edge
+R|Hive_03=OUTSKIRTS=Kingdom's Edge
+R|Hive_03_c=OUTSKIRTS=Kingdom's Edge
+R|Hive_04=OUTSKIRTS=Kingdom's Edge
+R|Hive_05=OUTSKIRTS=Kingdom's Edge
+R|Mines_01=MINES=Crystal Peak
+R|Mines_02=MINES=Crystal Peak
+R|Mines_03=MINES=Crystal Peak
+R|Mines_04=MINES=Crystal Peak
+R|Mines_05=MINES=Crystal Peak
+R|Mines_06=MINES=Crystal Peak
+R|Mines_07=MINES=Crystal Peak
+R|Mines_10=MINES=Crystal Peak
+R|Mines_11=MINES=Crystal Peak
+R|Mines_13=MINES=Crystal Peak
+R|Mines_16=MINES=Crystal Peak
+R|Mines_17=MINES=Crystal Peak
+R|Mines_18=MINES=Crystal Peak
+R|Mines_19=MINES=Crystal Peak
+R|Mines_20=MINES=Crystal Peak
+R|Mines_23=MINES=Crystal Peak
+R|Mines_24=MINES=Crystal Peak
+R|Mines_25=MINES=Crystal Peak
+R|Mines_28=MINES=Crystal Peak
+R|Mines_29=MINES=Crystal Peak
+R|Mines_30=MINES=Crystal Peak
+R|Mines_31=MINES=Crystal Peak
+R|Mines_32=MINES=Crystal Peak
+R|Mines_33=CROSSROADS=Forgotten Crossroads
+R|Mines_34=MINES=Crystal Peak
+R|Mines_35=MINES=Crystal Peak
+R|Mines_36=MINES=Crystal Peak
+R|Mines_37=MINES=Crystal Peak
+R|RestingGrounds_02=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_04=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_05=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_06=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_07=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_08=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_09=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_10=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_12=RESTING_GROUNDS=Resting Grounds
+R|RestingGrounds_17=RESTING_GROUNDS=Resting Grounds
+R|Room_Bretta=TOWN=Dirtmouth
+R|Room_Charm_Shop=CROSSROADS=Forgotten Crossroads
+R|Room_Colosseum_01=OUTSKIRTS=Kingdom's Edge
+R|Room_Colosseum_02=OUTSKIRTS=Kingdom's Edge
+R|Room_Colosseum_Spectate=OUTSKIRTS=Kingdom's Edge
+R|Room_Fungus_Shaman=FOG_CANYON=Fog Canyon
+R|Room_GG_Shortcut=WATERWAYS=Royal Waterways
+R|Room_Mansion=RESTING_GROUNDS=Resting Grounds
+R|Room_Mask_Maker=DEEPNEST=Deepnest
+R|Room_Mender_House=CROSSROADS=Forgotten Crossroads
+R|Room_Ouiji=TOWN=Dirtmouth
+R|Room_Queen=ROYAL_GARDENS=Queen's Gardens
+R|Room_Slug_Shrine=GREEN_PATH=Greenpath
+R|Room_Town_Stag_Station=TOWN=Dirtmouth
+R|Room_Wyrm=OUTSKIRTS=Kingdom's Edge
+R|Room_mapper=TOWN=Dirtmouth
+R|Room_nailmaster=CLIFFS=Howling Cliffs
+R|Room_nailmaster_02=GREEN_PATH=Greenpath
+R|Room_nailmaster_03=OUTSKIRTS=Kingdom's Edge
+R|Room_nailsmith=CITY=City of Tears
+R|Room_ruinhouse=CROSSROADS=Forgotten Crossroads
+R|Room_shop=TOWN=Dirtmouth
+R|Room_spider_small=DEEPNEST=Deepnest
+R|Room_temple=CROSSROADS=Forgotten Crossroads
+R|Ruins1_01=CITY=City of Tears
+R|Ruins1_02=CITY=City of Tears
+R|Ruins1_03=CITY=City of Tears
+R|Ruins1_04=CITY=City of Tears
+R|Ruins1_05=CITY=City of Tears
+R|Ruins1_05b=CITY=City of Tears
+R|Ruins1_05c=CITY=City of Tears
+R|Ruins1_06=CITY=City of Tears
+R|Ruins1_09=CITY=City of Tears
+R|Ruins1_17=CITY=City of Tears
+R|Ruins1_18=CITY=City of Tears
+R|Ruins1_23=CITY=City of Tears
+R|Ruins1_24=CITY=City of Tears
+R|Ruins1_25=CITY=City of Tears
+R|Ruins1_27=CITY=City of Tears
+R|Ruins1_28=CITY=City of Tears
+R|Ruins1_29=CITY=City of Tears
+R|Ruins1_30=CITY=City of Tears
+R|Ruins1_31=CITY=City of Tears
+R|Ruins1_31b=CITY=City of Tears
+R|Ruins1_32=CITY=City of Tears
+R|Ruins2_01=CITY=City of Tears
+R|Ruins2_01_b=CITY=City of Tears
+R|Ruins2_03=CITY=City of Tears
+R|Ruins2_03b=CITY=City of Tears
+R|Ruins2_04=CITY=City of Tears
+R|Ruins2_05=CITY=City of Tears
+R|Ruins2_06=CITY=City of Tears
+R|Ruins2_07=CITY=City of Tears
+R|Ruins2_08=CITY=City of Tears
+R|Ruins2_09=CITY=City of Tears
+R|Ruins2_10=RESTING_GROUNDS=Resting Grounds
+R|Ruins2_10b=CITY=City of Tears
+R|Ruins2_11=CITY=City of Tears
+R|Ruins2_11_b=CITY=City of Tears
+R|Ruins2_Watcher_Room=CITY=City of Tears
+R|Ruins_Bathhouse=CITY=City of Tears
+R|Ruins_Elevator=CITY=City of Tears
+R|Ruins_House_01=CITY=City of Tears
+R|Ruins_House_02=CITY=City of Tears
+R|Ruins_House_03=CITY=City of Tears
+R|Town=TOWN=Dirtmouth
+R|Tutorial_01=KINGS_PASS=King's Pass
+R|Waterways_01=WATERWAYS=Royal Waterways
+R|Waterways_02=WATERWAYS=Royal Waterways
+R|Waterways_03=WATERWAYS=Royal Waterways
+R|Waterways_04=WATERWAYS=Royal Waterways
+R|Waterways_04b=WATERWAYS=Royal Waterways
+R|Waterways_05=WATERWAYS=Royal Waterways
+R|Waterways_06=WATERWAYS=Royal Waterways
+R|Waterways_07=WATERWAYS=Royal Waterways
+R|Waterways_08=WATERWAYS=Royal Waterways
+R|Waterways_09=WATERWAYS=Royal Waterways
+R|Waterways_12=WATERWAYS=Royal Waterways
+R|Waterways_13=WATERWAYS=Royal Waterways
+R|Waterways_14=WATERWAYS=Royal Waterways
+R|Waterways_15=WATERWAYS=Royal Waterways
+R|White_Palace_01=WHITE_PALACE=White Palace
+R|White_Palace_02=WHITE_PALACE=White Palace
+R|White_Palace_03_hub=WHITE_PALACE=White Palace
+R|White_Palace_04=WHITE_PALACE=White Palace
+R|White_Palace_05=WHITE_PALACE=White Palace
+R|White_Palace_06=WHITE_PALACE=White Palace
+R|White_Palace_07=WHITE_PALACE=White Palace
+R|White_Palace_08=WHITE_PALACE=White Palace
+R|White_Palace_09=WHITE_PALACE=White Palace
+R|White_Palace_11=WHITE_PALACE=White Palace
+R|White_Palace_12=WHITE_PALACE=White Palace
+R|White_Palace_13=WHITE_PALACE=White Palace
+R|White_Palace_14=WHITE_PALACE=White Palace
+R|White_Palace_15=WHITE_PALACE=White Palace
+R|White_Palace_16=WHITE_PALACE=White Palace
+R|White_Palace_17=WHITE_PALACE=White Palace
+R|White_Palace_18=WHITE_PALACE=White Palace
+R|White_Palace_19=WHITE_PALACE=White Palace
+R|White_Palace_20=WHITE_PALACE=White Palace
